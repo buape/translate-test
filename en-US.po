@@ -1,0 +1,4926 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en-US\n"
+"X-Generator: saykit\n"
+
+#: src/bot/commands/levels/xp/prune.ts:93
+msgid "[View the pruned users]({url})"
+msgstr "[View the pruned users]({url})"
+
+#: src/utils/getSettingDescription.ts:158
+#: src/utils/getSettingDescription.ts:168
+#: src/utils/getSettingDescription.ts:178
+msgid "{0}"
+msgstr "{0}"
+
+#: src/bot/commands/levels/import.ts:90
+msgid "{0} (API Key Required)"
+msgstr "{0} (API Key Required)"
+
+#: src/bot/commands/levels/import.ts:72
+#: src/bot/commands/levels/import.ts:83
+#: src/bot/commands/levels/import.ts:101
+#: src/bot/commands/levels/import.ts:112
+#: src/bot/commands/levels/import.ts:124
+msgid "{0} (File Upload Required)"
+msgstr "{0} (File Upload Required)"
+
+#: src/web/pages/main/StatusPage.tsx:313
+msgid "{0} {1}"
+msgstr "{0} {1}"
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:69
+msgid "{0} {1} will now be given when a user reaches level {2}{requiredRoleText}!"
+msgstr "{0} {1} will now be given when a user reaches level {2}{requiredRoleText}!"
+
+#: src/bot/commands/levels/import.ts:536
+msgid "{0} at level {1}"
+msgstr "{0} at level {1}"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:63
+#: src/web/pages/authorize/AuthorizeView.tsx:80
+msgid "{0} avatar"
+msgstr "{0} avatar"
+
+#: src/utils/getSettingDescription.ts:156
+msgid "{0} channels"
+msgstr "{0} channels"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:201
+#: src/bot/commands/settings/autoLeaderboard.ts:180
+msgid "{0} leaderboards are disabled for this server."
+msgstr "{0} leaderboards are disabled for this server."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:185
+#: src/bot/commands/settings/autoLeaderboard.ts:164
+msgid "{0} leaderboards are not available for this server."
+msgstr "{0} leaderboards are not available for this server."
+
+#: src/web/pages/authorize/AuthorizeView.tsx:58
+#: src/web/pages/authorize/AuthorizeView.tsx:75
+msgid "{0} logo"
+msgstr "{0} logo"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:155
+msgid "{0} Overview"
+msgstr "{0} Overview"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:93
+msgid "{0} Premium"
+msgstr "{0} Premium"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:440
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:447
+msgid "{0} req/min"
+msgstr "{0} req/min"
+
+#: src/utils/getSettingDescription.ts:166
+msgid "{0} roles"
+msgstr "{0} roles"
+
+#: src/bot/kiaiEvents/settingsChanged.ts:142
+msgid "{0} set setting `{1}` to `{prettyValue}`."
+msgstr "{0} set setting `{1}` to `{prettyValue}`."
+
+#: src/utils/getSettingDescription.ts:176
+msgid "{0} users"
+msgstr "{0} users"
+
+#: src/bot/commands/levels/xp/reset.ts:90
+msgid "{0} users have been reset."
+msgstr "{0} users have been reset."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:231
+msgid "{0} will how be given when a member becomes {1} on the leaderboard!"
+msgstr "{0} will how be given when a member becomes {1} on the leaderboard!"
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:67
+msgid "{0} will now be {1}{2}{3} when a user reaches level {4}{requiredRoleText}!"
+msgstr "{0} will now be {1}{2}{3} when a user reaches level {4}{requiredRoleText}!"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:38
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:44
+msgid "{0}: {1} → {2}"
+msgstr "{0}: {1} → {2}"
+
+#: src/bot/commands/levels/leaderboard.ts:339
+msgid "{0}. {name} - {1} Days"
+msgstr "{0}. {name} - {1} Days"
+
+#: src/bot/commands/levels/leaderboard.ts:335
+msgid "{0}. {name} - {1} Messages Sent"
+msgstr "{0}. {name} - {1} Messages Sent"
+
+#: src/bot/commands/levels/leaderboard.ts:337
+msgid "{0}. {name} - {1} Voice Minutes"
+msgstr "{0}. {name} - {1} Voice Minutes"
+
+#: src/bot/commands/levels/leaderboard.ts:327
+msgid "{0}. {name} - Level {level}{1} | {2} XP"
+msgstr "{0}. {name} - Level {level}{1} | {2} XP"
+
+#: src/bot/commands/misc/premium.ts:72
+msgid "{0}'s Premium Status: {1}"
+msgstr "{0}'s Premium Status: {1}"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:187
+msgid "{0}ms"
+msgstr "{0}ms"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:185
+msgid "{0}ms avg ({1} shards)"
+msgstr "{0}ms avg ({1} shards)"
+
+#: src/web/pages/main/StatusPage.tsx:215
+msgid "{BOT_NAME} {0}"
+msgstr "{BOT_NAME} {0}"
+
+#: src/bot/commands/settings/rewards/add-money.ts:73
+msgid "{BOT_NAME} does not have permission to use Unbelievaboat. Please use the link below to authorize {BOT_NAME}"
+msgstr "{BOT_NAME} does not have permission to use Unbelievaboat. Please use the link below to authorize {BOT_NAME}"
+
+#: src/bot/premadeMessages/error.ts:57
+msgid ""
+"{BOT_NAME} has encountered an error while {0}{errorMessage, select, undefined {} other {\n"
+"'{1}'}}.\n"
+"\n"
+"We recommend trying this action again, and if the issue persists, please contact our team in [#kiai-support]({SUPPORT_SERVER_INVITE_URL}) in our support server and provide them with the following error code."
+msgstr ""
+"{BOT_NAME} has encountered an error while {0}{errorMessage, select, undefined {} other {\n"
+"'{1}'}}.\n"
+"\n"
+"We recommend trying this action again, and if the issue persists, please contact our team in [#kiai-support]({SUPPORT_SERVER_INVITE_URL}) in our support server and provide them with the following error code."
+
+#: src/bot/premadeMessages/settingsCategory.ts:66
+msgid "{BOT_NAME} is missing the following {0}:"
+msgstr "{BOT_NAME} is missing the following {0}:"
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:21
+msgid "{name}"
+msgstr "{name}"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:75
+msgid "{settingName} Updated"
+msgstr "{settingName} Updated"
+
+#: src/bot/commands/levels/rank.ts:192
+msgid "{subject} level {0} - the maximum level - and {verb} {altXp} XP. {pronoun} need an additional {altRemainingXp} XP to reach the next level. {pronoun} are #{position} on the leaderboard."
+msgstr "{subject} level {0} - the maximum level - and {verb} {altXp} XP. {pronoun} need an additional {altRemainingXp} XP to reach the next level. {pronoun} are #{position} on the leaderboard."
+
+#: src/bot/commands/levels/rank.ts:196
+#: src/bot/commands/levels/rank.ts:467
+msgid "{subject} level {0} and {verb} {altXp} XP. {pronoun} need an additional {altRemainingXp} XP to reach the next level. {pronoun} are #{position} on the leaderboard.{nextRoleRewardText}"
+msgstr "{subject} level {0} and {verb} {altXp} XP. {pronoun} need an additional {altRemainingXp} XP to reach the next level. {pronoun} are #{position} on the leaderboard.{nextRoleRewardText}"
+
+#: src/bot/kiaiEvents/xpModified.ts:41
+msgid "{target} {0}"
+msgstr "{target} {0}"
+
+#: src/bot/commands/levels/xp/set.ts:146
+msgid "{target} {0} {1} XP."
+msgstr "{target} {0} {1} XP."
+
+#: src/bot/commands/levels/xp/set.ts:147
+msgid "{target} {0} now level {1}."
+msgstr "{target} {0} now level {1}."
+
+#: src/bot/commands/levels/xp/remove.ts:162
+msgid "{target} lost {0} {1}."
+msgstr "{target} lost {0} {1}."
+
+#: src/bot/commands/levels/xp/remove.ts:161
+msgid "{target} lost {0} XP."
+msgstr "{target} lost {0} XP."
+
+#: src/bot/commands/levels/xp/add.ts:159
+msgid "{target} received {0} {1}."
+msgstr "{target} received {0} {1}."
+
+#: src/bot/commands/levels/xp/add.ts:158
+msgid "{target} received {0} XP."
+msgstr "{target} received {0} XP."
+
+#: src/settings/GUILD_SETTINGS.ts:719
+#: src/bot/kiaiEvents/xpStreak.ts:56
+msgid "{user} is on a **{streak}** day streak and earned **{bonus}** XP!"
+msgstr "{user} is on a **{streak}** day streak and earned **{bonus}** XP!"
+
+#: src/database/levelUp.ts:19
+msgid ""
+"# Level Up!\n"
+"Congratulations {user}, you leveled up to level {level}!"
+msgstr ""
+"# Level Up!\n"
+"Congratulations {user}, you leveled up to level {level}!"
+
+#: src/bot/kiaiEvents/xpModified.ts:34
+msgid "<@{0}> {1}"
+msgstr "<@{0}> {1}"
+
+#: src/bot/commands/levels/xp/reset.ts:89
+msgid "<@{0}> has been reset."
+msgstr "<@{0}> has been reset."
+
+#: src/bot/commands/levels/cooldown/list.ts:57
+msgid "<@&{roleId}> has a {0} cooldown that expires {timestamp}."
+msgstr "<@&{roleId}> has a {0} cooldown that expires {timestamp}."
+
+#: src/bot/commands/levels/cooldown/list.ts:58
+msgid "<@&{roleId}> has a {0} cooldown."
+msgstr "<@&{roleId}> has a {0} cooldown."
+
+#: src/bot/commands/levels/multiplier/list.ts:61
+msgid "<@&{roleId}> has a {multiplier}x multiplier that expires {timestamp}."
+msgstr "<@&{roleId}> has a {multiplier}x multiplier that expires {timestamp}."
+
+#: src/bot/commands/levels/multiplier/list.ts:62
+msgid "<@&{roleId}> has a {multiplier}x multiplier."
+msgstr "<@&{roleId}> has a {multiplier}x multiplier."
+
+#: src/bot/commands/levels/multiplier/list.ts:55
+msgid "<#{channelId}> has a {multiplier}x multiplier that expires {timestamp}."
+msgstr "<#{channelId}> has a {multiplier}x multiplier that expires {timestamp}."
+
+#: src/bot/commands/levels/multiplier/list.ts:56
+msgid "<#{channelId}> has a {multiplier}x multiplier."
+msgstr "<#{channelId}> has a {multiplier}x multiplier."
+
+#: src/web/pages/main/premium/PremiumPage.tsx:143
+msgid "$1.99-9.99/mo"
+msgstr "$1.99-9.99/mo"
+
+#: src/web/pages/main/premium/PremiumPage.tsx:186
+msgid "$2.99/mo"
+msgstr "$2.99/mo"
+
+#: src/web/pages/main/premium/PremiumPage.tsx:102
+msgid "$4.99 Lifetime"
+msgstr "$4.99 Lifetime"
+
+#: src/web/components/BreakpointIndicator.tsx:19
+msgid "2xl"
+msgstr "2xl"
+
+#: src/bot/settings/customFlowHandlers/rankCardBackground.ts:65
+msgid "A custom background has already been set, would you like to remove it or change it?"
+msgstr "A custom background has already been set, would you like to remove it or change it?"
+
+#: src/settings/GUILD_SETTINGS.ts:513
+msgid "A template for automatically updating user nicknames based on their level."
+msgstr "A template for automatically updating user nicknames based on their level."
+
+#: src/bot/commands/misc/about.ts:14
+msgid "about"
+msgstr "about"
+
+#: src/web/components/TRPCErrorBoundary.tsx:47
+msgid "Access Denied"
+msgstr "Access Denied"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:162
+msgid "Act as you or login to your account."
+msgstr "Act as you or login to your account."
+
+#: src/settings/GUILD_SETTINGS.ts:359
+msgid "Action After Claim"
+msgstr "Action After Claim"
+
+#: src/bot-staff/commands/forwarder.ts:297
+msgid "Action canceled"
+msgstr "Action canceled"
+
+#: src/bot-staff/components/cancel.ts:17
+msgid "Action has been canceled."
+msgstr "Action has been canceled."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:140
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:117
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:164
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:331
+msgid "Active"
+msgstr "Active"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:206
+msgid "Active Users"
+msgstr "Active Users"
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:218
+msgid "Activity bootstrap failed"
+msgstr "Activity bootstrap failed"
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:257
+msgid "Activity login failed"
+msgstr "Activity login failed"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:31
+#: src/bot/commands/settings/rewards/index.ts:17
+#: src/bot/commands/levels/xp/add.ts:17
+msgid "add"
+msgstr "add"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:636
+#: src/bot/commands/settings/rewards/add-role.ts:45
+msgid "Add"
+msgstr "Add"
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:28
+msgid "Add a custom message reward to the server."
+msgstr "Add a custom message reward to the server."
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:29
+msgid "Add a custom nickname reward to the server."
+msgstr "Add a custom nickname reward to the server."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:34
+msgid "Add a leaderboard role reward to the server."
+msgstr "Add a leaderboard role reward to the server."
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:26
+msgid "Add a money reward to the server using Unbelievaboat."
+msgstr "Add a money reward to the server using Unbelievaboat."
+
+#: src/bot/commands/settings/rewards/index.ts:20
+msgid "Add a reward to the server."
+msgstr "Add a reward to the server."
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:24
+msgid "Add a role reward to the server."
+msgstr "Add a role reward to the server."
+
+#: src/web/components/ChannelSelect.tsx:282
+msgid "Add Channels"
+msgstr "Add Channels"
+
+#: src/settings/CATEGORIES.ts:50
+msgid "Add or remove roles, channels, or users from XP denylists."
+msgstr "Add or remove roles, channels, or users from XP denylists."
+
+#: src/web/components/RoleSelect.tsx:260
+msgid "Add Roles"
+msgstr "Add Roles"
+
+#: src/web/pages/main/MarketingPage.tsx:47
+msgid "Add to Discord"
+msgstr "Add to Discord"
+
+#: src/web/components/UserSelect.tsx:194
+msgid "Add Users"
+msgstr "Add Users"
+
+#: src/bot/commands/levels/xp/add.ts:20
+msgid "Add XP to a user or users with a role."
+msgstr "Add XP to a user or users with a role."
+
+#: src/bot/commands/settings/rewards/add-role.ts:37
+msgid "add_or_remove"
+msgstr "add_or_remove"
+
+#: src/web/pages/main/premium/PremiumPage.tsx:189
+msgid "Add-on to Kiai Server Premium"
+msgstr "Add-on to Kiai Server Premium"
+
+#: src/settings/CATEGORIES.ts:64
+msgid "Adjust settings for level up messages and rank cards."
+msgstr "Adjust settings for level up messages and rank cards."
+
+#: src/settings/CATEGORIES.ts:56
+msgid "Adjust settings for weekly and monthly leaderboards."
+msgstr "Adjust settings for weekly and monthly leaderboards."
+
+#: src/bot/components/settings/flows/xpDropClaimAction.ts:39
+msgid "After an XP drop is claimed, delete the message"
+msgstr "After an XP drop is claimed, delete the message"
+
+#: src/bot/components/settings/flows/xpDropClaimAction.ts:33
+msgid "After an XP drop is claimed, edit the message to show the user who claimed the XP"
+msgstr "After an XP drop is claimed, edit the message to show the user who claimed the XP"
+
+#: src/bot/commands/settings/reset.ts:22
+msgid "all"
+msgstr "all"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:108
+#: src/bot/commands/settings/leaderboardRoles.ts:90
+msgid "All"
+msgstr "All"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:495
+msgid "All leaderboard roles have been successfully synced!"
+msgstr "All leaderboard roles have been successfully synced!"
+
+#: src/bot/commands/settings/reset.ts:40
+msgid ""
+"All settings, data, XP, and levels will be reset. This cannot be undone.\n"
+"\n"
+"The confirmation button will be enabled {confirmationTimestamp}."
+msgstr ""
+"All settings, data, XP, and levels will be reset. This cannot be undone.\n"
+"\n"
+"The confirmation button will be enabled {confirmationTimestamp}."
+
+#: src/bot/commands/settings/reset.ts:230
+#: src/bot/components/reset.ts:66
+msgid "All XP and level data has been reset."
+msgstr "All XP and level data has been reset."
+
+#: src/bot/commands/settings/reset.ts:175
+msgid "All XP and level data will be reset. This cannot be undone."
+msgstr "All XP and level data will be reset. This cannot be undone."
+
+#: src/web/pages/authorize/AuthorizeView.tsx:128
+#: src/web/pages/authorize/AuthorizeView.tsx:154
+msgid "allow"
+msgstr "allow"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:572
+msgid "Allowed guild IDs"
+msgstr "Allowed guild IDs"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:215
+msgid "Allowed guild limit exceeded ({0} max)"
+msgstr "Allowed guild limit exceeded ({0} max)"
+
+#: src/bot/commands/settings/rewards/add-money.ts:107
+#: src/bot/commands/settings/rewards/add-nickname.ts:62
+#: src/bot/commands/settings/rewards/add-role.ts:113
+msgid "Already Exists"
+msgstr "Already Exists"
+
+#: src/bot/commands/settings/rewards/add-money.ts:17
+#: src/bot/commands/levels/drop.ts:30
+#: src/bot/commands/levels/multiplier/set.ts:61
+msgid "amount"
+msgstr "amount"
+
+#: src/settings/GUILD_SETTINGS.ts:206
+msgid "Amount"
+msgstr "Amount"
+
+#: src/bot/premadeMessages/error.ts:73
+msgid "An error has occurred"
+msgstr "An error has occurred"
+
+#: src/bot/commands/levels/import.ts:448
+#: src/bot/commands/levels/import.ts:468
+msgid "An error occurred while importing data from {0}. Please try again later. If this error persists, please contact staff."
+msgstr "An error occurred while importing data from {0}. Please try again later. If this error persists, please contact staff."
+
+#: src/bot/commands/misc/ping.ts:103
+#: src/bot/commands/misc/ping.ts:136
+msgid "An error occurred while trying to fetch the bot's ping."
+msgstr "An error occurred while trying to fetch the bot's ping."
+
+#: src/bot/components/customFormula.ts:35
+msgid "An internal error occurred"
+msgstr "An internal error occurred"
+
+#: src/bot/modals/customFormula.ts:101
+#: src/bot/components/customFormula.ts:32
+msgid "An internal error occurred while trying to set the custom formula. Please try again later or contact support if the issue persists."
+msgstr "An internal error occurred while trying to set the custom formula. Please try again later or contact support if the issue persists."
+
+#: src/bot/components/settings/messageReactionsDailyMaxSelect.ts:53
+msgid "An internal error occurred while trying to set the max daily reactions eligible for xp. Please try again later or contact support if the issue persists."
+msgstr "An internal error occurred while trying to set the max daily reactions eligible for xp. Please try again later or contact support if the issue persists."
+
+#: src/bot/structures/KiaiCommand.ts:101
+#: src/bot/modals/levelUpMessage.ts:175
+#: src/bot/modals/xpDecayInterval.ts:79
+#: src/bot/components/leaderboardFindMe.ts:72
+#: src/bot/components/leaderboardNav.ts:72
+#: src/bot/components/settings/flows/xpDropClaimAction.ts:63
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:64
+#: src/bot/commands/settings/leaderboardRoles.ts:118
+#: src/bot/commands/settings/leaderboardRoles.ts:131
+#: src/bot/commands/settings/leaderboardRoles.ts:279
+#: src/bot/commands/settings/leaderboardRoles.ts:427
+#: src/bot/commands/settings/autoLeaderboard.ts:115
+#: src/bot/commands/settings/application.ts:245
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:64
+#: src/bot/commands/misc/premium.ts:35
+#: src/bot/commands/settings/settings.ts:24
+#: src/bot/commands/levels/leaderboard.ts:206
+#: src/bot/commands/settings/levelUpMessages.ts:160
+#: src/bot/commands/settings/levelUpMessages.ts:203
+#: src/bot/commands/levels/import.ts:171
+#: src/bot/commands/levels/xp/prune.ts:158
+msgid "An internal error occurred."
+msgstr "An internal error occurred."
+
+#: src/web/components/TRPCErrorBoundary.tsx:77
+#: src/web/components/TRPCErrorBoundary.tsx:89
+#: src/web/components/TRPCErrorBoundary.tsx:106
+#: src/web/components/TRPCErrorBoundary.tsx:117
+msgid "An unexpected error occurred. Please try again."
+msgstr "An unexpected error occurred. Please try again."
+
+#: src/settings/GUILD_SETTINGS.ts:246
+msgid "An XP drop must happen at least once per day. If you want to disable XP drops, please turn off the XP drop system."
+msgstr "An XP drop must happen at least once per day. If you want to disable XP drops, please turn off the XP drop system."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:103
+msgid "Any extra description you want to add to the top of the leaderboard."
+msgstr "Any extra description you want to add to the top of the leaderboard."
+
+#: src/web/pages/main/StatusPage.tsx:94
+msgid "API"
+msgstr "API"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:289
+msgid "API Application Controls"
+msgstr "API Application Controls"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:168
+msgid "API application created"
+msgstr "API application created"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:93
+#: src/web/components/sidebar/userMenu.tsx:60
+msgid "API Applications"
+msgstr "API Applications"
+
+#: src/web/pages/dashboard/applications/ApiApplicationKeySection.tsx:19
+msgid "API Key"
+msgstr "API Key"
+
+#: src/web/pages/dashboard/applications/ApiApplicationKeySection.tsx:28
+msgid "API key copied"
+msgstr "API key copied"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:487
+msgid "API key regenerated"
+msgstr "API key regenerated"
+
+#: src/bot/commands/levels/import.ts:141
+msgid "api_key"
+msgstr "api_key"
+
+#: src/bot/commands/settings/application.ts:266
+msgid "application"
+msgstr "application"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:424
+msgid "Application active"
+msgstr "Application active"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:314
+msgid "Application avatar"
+msgstr "Application avatar"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:369
+msgid "Application ID"
+msgstr "Application ID"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:123
+msgid "Application ID must be a valid Discord snowflake"
+msgstr "Application ID must be a valid Discord snowflake"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:367
+msgid "Application Settings"
+msgstr "Application Settings"
+
+#: src/bot/commands/levels/import.ts:539
+msgid "Are These Your Role Rewards?"
+msgstr "Are These Your Role Rewards?"
+
+#: src/bot/commands/levels/xp/prune.ts:92
+msgid "Are you sure you want to prune {countLabel} from {0}? This action can not be undone."
+msgstr "Are you sure you want to prune {countLabel} from {0}? This action can not be undone."
+
+#: src/web/pages/debug/DebugPage.tsx:36
+msgid "Array"
+msgstr "Array"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:48
+#: src/web/pages/dashboard/DashboardSidebar.tsx:150
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:100
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:366
+msgid "Audit Log"
+msgstr "Audit Log"
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:182
+msgid "Authenticating with Discord client"
+msgstr "Authenticating with Discord client"
+
+#: src/web/components/TRPCErrorBoundary.tsx:38
+msgid "Authentication Required"
+msgstr "Authentication Required"
+
+#: src/bot/commands/settings/application.ts:97
+#: src/bot/commands/settings/application.ts:113
+msgid "Authorization was unsuccessful."
+msgstr "Authorization was unsuccessful."
+
+#: src/bot/commands/settings/application.ts:32
+msgid "authorize"
+msgstr "authorize"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:33
+#: src/web/pages/authorize/AuthorizeView.tsx:209
+msgid "Authorize"
+msgstr "Authorize"
+
+#: src/bot/commands/settings/application.ts:35
+msgid "Authorize an external application to use your server."
+msgstr "Authorize an external application to use your server."
+
+#: src/bot/commands/settings/application.ts:70
+msgid "Authorize Application"
+msgstr "Authorize Application"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:51
+msgid "Authorize Link Generator"
+msgstr "Authorize Link Generator"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:176
+msgid "Authorize URL copied"
+msgstr "Authorize URL copied"
+
+#: src/bot/commands/settings/application.ts:249
+msgid "Authorized Applications"
+msgstr "Authorized Applications"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:169
+msgid "Authorized servers"
+msgstr "Authorized servers"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:354
+msgid "Authorized Servers"
+msgstr "Authorized Servers"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:209
+msgid "Authorizing..."
+msgstr "Authorizing..."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:202
+msgid "Auto Leaderboard Created"
+msgstr "Auto Leaderboard Created"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:289
+msgid "Auto Leaderboard Deleted"
+msgstr "Auto Leaderboard Deleted"
+
+#: src/settings/GUILD_SETTINGS.ts:500
+msgid "Auto-Delete Level Up Messages"
+msgstr "Auto-Delete Level Up Messages"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:304
+msgid "auto-leaderboard"
+msgstr "auto-leaderboard"
+
+#: src/settings/GUILD_SETTINGS.ts:502
+msgid "Automatically deletes level up messages after a short delay."
+msgstr "Automatically deletes level up messages after a short delay."
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:402
+msgid "Avatar URL"
+msgstr "Avatar URL"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:136
+msgid "Avatar URL must be a valid URL"
+msgstr "Avatar URL must be a valid URL"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:380
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:265
+#: src/bot/components/settings/preferencesBack.ts:11
+#: src/bot/components/settings/settingsBack.ts:24
+msgid "Back"
+msgstr "Back"
+
+#: src/bot/premadeMessages/settingsCategory.ts:32
+#: src/bot/premadeMessages/settingsCategory.ts:38
+msgid "Bad interaction"
+msgstr "Bad interaction"
+
+#: src/bot/commands/settings/rewards/add-money.ts:36
+msgid "bank"
+msgstr "bank"
+
+#: src/bot/commands/settings/levelUpMessages.ts:233
+msgid "Base"
+msgstr "Base"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:160
+msgid "Billing portal is currently unavailable"
+msgstr "Billing portal is currently unavailable"
+
+#: src/settings/GUILD_SETTINGS.ts:690
+msgid "Bonus XP per Streak Day"
+msgstr "Bonus XP per Streak Day"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:486
+msgid "Bot Controls"
+msgstr "Bot Controls"
+
+#: src/bot/commands/misc/about.ts:35
+msgid "Bot ID: {0}"
+msgstr "Bot ID: {0}"
+
+#: src/bot/commands/levels/import.ts:640
+msgid "Bot settings such as min. XP per message."
+msgstr "Bot settings such as min. XP per message."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:298
+msgid "Bot started"
+msgstr "Bot started"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:438
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:488
+msgid "Bot status"
+msgstr "Bot status"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:298
+msgid "Bot stopped"
+msgstr "Bot stopped"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:550
+msgid "Bot token"
+msgstr "Bot token"
+
+#: src/bot/commands/levels/rank.ts:84
+msgid "Bots Cannot Gain XP"
+msgstr "Bots Cannot Gain XP"
+
+#: src/bot/commands/levels/rank.ts:85
+msgid "Bots cannot gain XP and therefore do not have a rank. You can still check the rank of other humans though."
+msgstr "Bots cannot gain XP and therefore do not have a rank. You can still check the rank of other humans though."
+
+#: src/web/pages/authorize/AuthorizeView.tsx:37
+msgid "by"
+msgstr "by"
+
+#: src/settings/USER_SETTINGS.ts:80
+msgid "Bypass Fronter"
+msgstr "Bypass Fronter"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:189
+#: src/bot/components/cancel.ts:11
+#: src/bot/commands/settings/reset.ts:51
+#: src/bot/commands/settings/reset.ts:61
+#: src/bot/commands/settings/reset.ts:183
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/bot/components/cancel.ts:21
+msgid "Canceled"
+msgstr "Canceled"
+
+#: src/bot-staff/commands/request-access.ts:57
+#: src/bot-staff/commands/request-access.ts:71
+#: src/bot-staff/commands/request-access.ts:95
+msgid "Cannot Request Access"
+msgstr "Cannot Request Access"
+
+#: src/web/components/UnsavedChanges.tsx:61
+msgid "Careful — you have unsaved changes!"
+msgstr "Careful — you have unsaved changes!"
+
+#: src/web/components/ChannelSelect.tsx:229
+msgid "Categories"
+msgstr "Categories"
+
+#: src/bot/components/settings/flows/rankCardBackground.ts:36
+msgid "Change"
+msgstr "Change"
+
+#: src/bot/modals/xpDropAmount.ts:102
+#: src/bot/modals/xpDecayInterval.ts:130
+#: src/bot/components/settings/messageReactionsDailyMaxSelect.ts:79
+#: src/bot/components/settings/flows/xpDropClaimAction.ts:97
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:98
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:98
+msgid "Changes saved successfully, please re-run the command to see the updated settings."
+msgstr "Changes saved successfully, please re-run the command to see the updated settings."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:39
+#: src/bot/commands/settings/rewards/add-message.ts:32
+#: src/bot/commands/levels/drop.ts:41
+msgid "channel"
+msgstr "channel"
+
+#: src/bot/commands/levels/multiplier/set.ts:46
+#: src/bot/commands/levels/multiplier/clear.ts:45
+msgid "Channel"
+msgstr "Channel"
+
+#: src/bot/commands/levels/multiplier/set.ts:259
+msgid "Channel for <#{channelId}> multiplier set to {amount}x and expires {timestamp}."
+msgstr "Channel for <#{channelId}> multiplier set to {amount}x and expires {timestamp}."
+
+#: src/bot/commands/levels/multiplier/set.ts:260
+msgid "Channel for <#{channelId}> multiplier set to {amount}x."
+msgstr "Channel for <#{channelId}> multiplier set to {amount}x."
+
+#: src/bot/commands/levels/multiplier/clear.ts:151
+msgid "Channel multiplier cleared."
+msgstr "Channel multiplier cleared."
+
+#: src/bot/commands/levels/multiplier/list.ts:80
+msgid "Channel Multipliers"
+msgstr "Channel Multipliers"
+
+#: src/settings/GUILD_SETTINGS.ts:593
+msgid "Channels where users will not earn any XP."
+msgstr "Channels where users will not earn any XP."
+
+#: src/bot/commands/misc/ping.ts:13
+msgid "Check the bot's latency."
+msgstr "Check the bot's latency."
+
+#: src/bot/commands/levels/leaderboard.ts:36
+msgid "Check the leaderboard for this server."
+msgstr "Check the leaderboard for this server."
+
+#: src/bot/commands/levels/rank.ts:55
+msgid "Check the rank of yourself or another user."
+msgstr "Check the rank of yourself or another user."
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:63
+msgid "Checking Activity environment"
+msgstr "Checking Activity environment"
+
+#: src/bot/commands/levels/import.ts:331
+msgid "Choose which information you would like to transfer from the imported data."
+msgstr "Choose which information you would like to transfer from the imported data."
+
+#: src/bot/components/xpDrop.ts:19
+msgid "Claim {0} XP"
+msgstr "Claim {0} XP"
+
+#: src/bot/commands/settings/levelUpMessages.ts:67
+#: src/bot/commands/levels/cooldown/clear.ts:23
+#: src/bot/commands/levels/multiplier/clear.ts:26
+msgid "clear"
+msgstr "clear"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:118
+msgid "Clear"
+msgstr "Clear"
+
+#: src/bot/commands/levels/cooldown/clear.ts:26
+msgid "Clear a cooldown override."
+msgstr "Clear a cooldown override."
+
+#: src/bot/commands/settings/levelUpMessages.ts:70
+msgid "Clear a level up message."
+msgstr "Clear a level up message."
+
+#: src/bot/commands/levels/multiplier/clear.ts:29
+msgid "Clear the multiplier for a user."
+msgstr "Clear the multiplier for a user."
+
+#: src/bot/commands/settings/levelUpMessages.ts:117
+msgid "Cleared the level up message for level {level}."
+msgstr "Cleared the level up message for level {level}."
+
+#: src/web/components/ChannelSelect.tsx:292
+msgid "Click on a channel below to remove it."
+msgstr "Click on a channel below to remove it."
+
+#: src/web/components/RoleSelect.tsx:270
+msgid "Click on a role below to remove it."
+msgstr "Click on a role below to remove it."
+
+#: src/web/components/UserSelect.tsx:202
+msgid "Click on a user below to remove it."
+msgstr "Click on a user below to remove it."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:455
+msgid "Client ID"
+msgstr "Client ID"
+
+#: src/web/components/ui/dialog.tsx:76
+#: src/web/components/ui/sheet.tsx:78
+msgid "Close"
+msgstr "Close"
+
+#: src/bot/commands/misc/redeem.ts:20
+#: src/bot/commands/misc/referral.ts:22
+msgid "code"
+msgstr "code"
+
+#: src/bot-staff/commands/generate-code.ts:85
+msgid "Code generated"
+msgstr "Code generated"
+
+#: src/database/magicCode.ts:125
+msgid "Code redeemed successfully! This server now has an active premium subscription."
+msgstr "Code redeemed successfully! This server now has an active premium subscription."
+
+#: src/database/magicCode.ts:69
+msgid "Code redeemed successfully! You now have an active premium subscription."
+msgstr "Code redeemed successfully! You now have an active premium subscription."
+
+#: src/bot/modals/levelUpMessage.ts:49
+msgid "Color"
+msgstr "Color"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:380
+msgid "Coming Soon (gonna pull this from CMS)"
+msgstr "Coming Soon (gonna pull this from CMS)"
+
+#: src/web/pages/main/MarketingPage.tsx:39
+msgid "community"
+msgstr "community"
+
+#: src/web/pages/dashboard/Setting.tsx:89
+#: src/utils/getSettingDescription.ts:65
+msgid "Configure {0} for this server."
+msgstr "Configure {0} for this server."
+
+#: src/bot/premadeMessages/settingsCategory.ts:71
+msgid "Connect"
+msgstr "Connect"
+
+#: src/bot/commands/misc/premium.ts:118
+msgid ""
+"Consider supporting Kiai with Server Premium for some awesome perks:\n"
+"- Customizable rank cards\n"
+"- Control over XP streaks settings\n"
+"- Unlimited temporary multipliers\n"
+"...and more at kiai.app/premium"
+msgstr ""
+"Consider supporting Kiai with Server Premium for some awesome perks:\n"
+"- Customizable rank cards\n"
+"- Control over XP streaks settings\n"
+"- Unlimited temporary multipliers\n"
+"...and more at kiai.app/premium"
+
+#: src/settings/CATEGORIES.ts:8
+#: src/settings/GUILD_SETTINGS.ts:9
+msgid "Control status, cooldown, min/max, etc. for the Message XP system."
+msgstr "Control status, cooldown, min/max, etc. for the Message XP system."
+
+#: src/settings/CATEGORIES.ts:15
+#: src/settings/GUILD_SETTINGS.ts:127
+msgid "Control status, XP rate, etc. for the Voice XP system."
+msgstr "Control status, XP rate, etc. for the Voice XP system."
+
+#: src/bot/commands/levels/cooldown/index.ts:17
+msgid "cooldown"
+msgstr "cooldown"
+
+#: src/bot/commands/levels/cooldown/clear.ts:76
+msgid "Cooldown Cleared"
+msgstr "Cooldown Cleared"
+
+#: src/bot/commands/levels/cooldown/set.ts:196
+msgid "Cooldown for <@&{roleId}> set to {duration} and expires {timestamp}."
+msgstr "Cooldown for <@&{roleId}> set to {duration} and expires {timestamp}."
+
+#: src/bot/commands/levels/cooldown/set.ts:197
+msgid "Cooldown for <@&{roleId}> set to {duration}."
+msgstr "Cooldown for <@&{roleId}> set to {duration}."
+
+#: src/bot/commands/levels/cooldown/clear.ts:106
+msgid "Cooldown Override Not Found"
+msgstr "Cooldown Override Not Found"
+
+#: src/bot/commands/levels/cooldown/set.ts:146
+msgid "Cooldown Set"
+msgstr "Cooldown Set"
+
+#: src/bot/premadeMessages/error.ts:113
+#: src/bot/premadeMessages/error.ts:125
+msgid "Copy Error ID on Mobile"
+msgstr "Copy Error ID on Mobile"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:28
+msgid "create"
+msgstr "create"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:31
+msgid "Create a new auto leaderboard."
+msgstr "Create a new auto leaderboard."
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:137
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:288
+msgid "Create API Application"
+msgstr "Create API Application"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:121
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:470
+msgid "Create Application"
+msgstr "Create Application"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:116
+msgid "Create one to start using the public API."
+msgstr "Create one to start using the public API."
+
+#: src/bot/commands/levels/import.ts:567
+msgid "Create Your Role Rewards Manually"
+msgstr "Create Your Role Rewards Manually"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:203
+msgid "Created an auto leaderboard for {0} in {1}, You should see it shortly."
+msgstr "Created an auto leaderboard for {0} in {1}, You should see it shortly."
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:93
+msgid "Creating Discord SDK instance"
+msgstr "Creating Discord SDK instance"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:469
+msgid "Creating..."
+msgstr "Creating..."
+
+#: src/web/pages/main/StatusPage.tsx:89
+msgid "Crons"
+msgstr "Crons"
+
+#: src/bot/rewards/util/RewardUtil.ts:43
+#: src/bot/rewards/util/RewardUtil.ts:115
+msgid "Custom Message at level {0}{requiredRole}"
+msgstr "Custom Message at level {0}{requiredRole}"
+
+#: src/bot/settings/customFlowHandlers/xpFormulaCustomFlow.ts:19
+#: src/bot/modals/customFormula.ts:69
+msgid "Customize Your Server's XP Formula"
+msgstr "Customize Your Server's XP Formula"
+
+#: src/bot/commands/misc/launch.ts:10
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: src/bot-staff/commands/request-access.ts:170
+msgid "Dashboard Access Granted"
+msgstr "Dashboard Access Granted"
+
+#: src/bot-staff/commands/request-access.ts:128
+#: src/bot-staff/commands/request-access.ts:140
+#: src/bot-staff/commands/request-access.ts:160
+msgid "Dashboard Access Not Granted"
+msgstr "Dashboard Access Not Granted"
+
+#: src/bot-staff/commands/request-access.ts:105
+msgid "Dashboard Access Request"
+msgstr "Dashboard Access Request"
+
+#: src/bot-staff/commands/request-access.ts:119
+msgid "Dashboard Access Request Timed Out"
+msgstr "Dashboard Access Request Timed Out"
+
+#: src/bot/commands/levels/export.ts:68
+msgid "Data Export Complete"
+msgstr "Data Export Complete"
+
+#: src/bot/commands/levels/export.ts:31
+msgid "Data Export in Progress"
+msgstr "Data Export in Progress"
+
+#: src/web/pages/main/StatusPage.tsx:102
+msgid "Database"
+msgstr "Database"
+
+#: src/web/pages/dashboard/Setting.tsx:205
+msgid "Days"
+msgstr "Days"
+
+#: src/bot/commands/settings/application.ts:130
+msgid "deauthorize"
+msgstr "deauthorize"
+
+#: src/bot-staff/commands/debug.ts:72
+msgid "Debug Failure"
+msgstr "Debug Failure"
+
+#: src/web/pages/debug/DebugPage.tsx:148
+msgid "Debug Report"
+msgstr "Debug Report"
+
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:34
+msgid "Decay the XP of all members every 3 days"
+msgstr "Decay the XP of all members every 3 days"
+
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:28
+msgid "Decay the XP of all members every day"
+msgstr "Decay the XP of all members every day"
+
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:40
+msgid "Decay the XP of all members every week"
+msgstr "Decay the XP of all members every week"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:55
+msgid "Decayed {count} users by {0} XP"
+msgstr "Decayed {count} users by {0} XP"
+
+#: src/settings/GUILD_SETTINGS.ts:556
+msgid "Default Rank Card Background"
+msgstr "Default Rank Card Background"
+
+#: src/settings/GUILD_SETTINGS.ts:568
+msgid "Default Rank Card Primary Color"
+msgstr "Default Rank Card Primary Color"
+
+#: src/settings/GUILD_SETTINGS.ts:579
+msgid "Default Rank Card Secondary Color"
+msgstr "Default Rank Card Secondary Color"
+
+#: src/settings/USER_SETTINGS.ts:6
+msgid "Default to Staff Mode"
+msgstr "Default to Staff Mode"
+
+#: src/web/pages/main/StatusPage.tsx:168
+msgid "Degraded"
+msgstr "Degraded"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:216
+msgid "delete"
+msgstr "delete"
+
+#: src/bot/commands/levels/xp/prune.ts:127
+msgid "Delete {countLabel}"
+msgstr "Delete {countLabel}"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:219
+msgid "Delete an existing auto leaderboard."
+msgstr "Delete an existing auto leaderboard."
+
+#: src/bot/components/settings/flows/xpDropClaimAction.ts:38
+msgid "Delete Message"
+msgstr "Delete Message"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:290
+msgid "Deleted the auto leaderboard for {0}."
+msgstr "Deleted the auto leaderboard for {0}."
+
+#: src/settings/GUILD_SETTINGS.ts:592
+msgid "Denied Channels"
+msgstr "Denied Channels"
+
+#: src/settings/GUILD_SETTINGS.ts:605
+msgid "Denied Roles"
+msgstr "Denied Roles"
+
+#: src/settings/GUILD_SETTINGS.ts:618
+msgid "Denied Users"
+msgstr "Denied Users"
+
+#: src/settings/CATEGORIES.ts:48
+msgid "Denylist"
+msgstr "Denylist"
+
+#: src/bot/commands/levels/import.ts:625
+msgid "Denylists"
+msgstr "Denylists"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:99
+msgid "description"
+msgstr "description"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:135
+msgid "Details"
+msgstr "Details"
+
+#: src/bot/commands/levels/import.ts:389
+msgid "Detecting Role Rewards"
+msgstr "Detecting Role Rewards"
+
+#: src/bot/components/settings/editSettingBoolean.ts:35
+msgid "Disable"
+msgstr "Disable"
+
+#: src/web/pages/main/StatusPage.tsx:170
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:466
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:164
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:331
+#: src/utils/getSettingDescription.ts:107
+#: src/utils/getSettingDescription.ts:190
+#: src/bot/kiaiEvents/settingsChanged.ts:51
+msgid "Disabled"
+msgstr "Disabled"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:371
+msgid "Discord application ID"
+msgstr "Discord application ID"
+
+#: src/web/components/Icon.tsx:98
+msgid "Discord Icon"
+msgstr "Discord Icon"
+
+#: src/web/components/ui/sidebar.tsx:211
+msgid "Displays the mobile sidebar."
+msgstr "Displays the mobile sidebar."
+
+#: src/bot/components/links.ts:11
+#: src/bot/commands/misc/about.ts:93
+msgid "Documentation"
+msgstr "Documentation"
+
+#: src/web/components/RoleSelect.tsx:85
+msgid "Don't see your role?"
+msgstr "Don't see your role?"
+
+#: src/bot/commands/settings/rewards/remove.ts:55
+msgid "Done! The reward `{id}` has been removed!"
+msgstr "Done! The reward `{id}` has been removed!"
+
+#: src/bot/commands/levels/drop.ts:19
+msgid "drop"
+msgstr "drop"
+
+#: src/settings/GUILD_SETTINGS.ts:290
+msgid "Drop Expiration Time"
+msgstr "Drop Expiration Time"
+
+#: src/settings/GUILD_SETTINGS.ts:235
+#: src/bot/modals/xpDropAmount.ts:34
+msgid "Drops per Day"
+msgstr "Drops per Day"
+
+#: src/bot/commands/levels/cooldown/set.ts:57
+msgid "duration"
+msgstr "duration"
+
+#: src/bot/commands/settings/levelUpMessages.ts:25
+msgid "edit"
+msgstr "edit"
+
+#: src/bot/commands/settings/levelUpMessages.ts:26
+msgid "Edit a level up message."
+msgstr "Edit a level up message."
+
+#: src/bot/modals/levelUpMessage.ts:124
+msgid "Edit Level Up Message"
+msgstr "Edit Level Up Message"
+
+#: src/bot/components/settings/flows/xpDropClaimAction.ts:32
+msgid "Edit Message"
+msgstr "Edit Message"
+
+#: src/utils/kiaiTime.ts:107
+#: src/utils/kiaiTime.ts:110
+#: src/utils/kiaiTime.ts:140
+#: src/utils/kiaiTime.ts:144
+#: src/utils/kiaiTime.ts:147
+msgid "en-US"
+msgstr "en-US"
+
+#: src/bot/components/settings/editSettingBoolean.ts:35
+msgid "Enable"
+msgstr "Enable"
+
+#: src/settings/CATEGORIES.ts:42
+#: src/settings/GUILD_SETTINGS.ts:374
+msgid "Enable giving XP for reactions and manage settings."
+msgstr "Enable giving XP for reactions and manage settings."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:253
+msgid "Enable this intent in Discord Developer Portal first."
+msgstr "Enable this intent in Discord Developer Portal first."
+
+#: src/settings/CATEGORIES.ts:29
+#: src/settings/GUILD_SETTINGS.ts:172
+msgid "Enable XP decay and adjust rates."
+msgstr "Enable XP decay and adjust rates."
+
+#: src/settings/CATEGORIES.ts:35
+#: src/settings/GUILD_SETTINGS.ts:225
+msgid "Enable XP drops and adjust rates."
+msgstr "Enable XP drops and adjust rates."
+
+#: src/settings/CATEGORIES.ts:22
+#: src/settings/GUILD_SETTINGS.ts:635
+msgid "Enable XP streaks and adjust rates and requirements."
+msgstr "Enable XP streaks and adjust rates and requirements."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:466
+#: src/utils/getSettingDescription.ts:107
+#: src/utils/getSettingDescription.ts:190
+#: src/bot/kiaiEvents/settingsChanged.ts:51
+msgid "Enabled"
+msgstr "Enabled"
+
+#: src/web/components/UserSelect.tsx:164
+msgid "Enter a user ID."
+msgstr "Enter a user ID."
+
+#: src/web/components/UserSelect.tsx:148
+msgid "Enter user ID..."
+msgstr "Enter user ID..."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:76
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:378
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:80
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:263
+msgid "Error"
+msgstr "Error"
+
+#: src/bot/premadeMessages/error.ts:108
+#: src/bot/premadeMessages/error.ts:120
+msgid "Error ID"
+msgstr "Error ID"
+
+#: src/bot/commands/levels/import.ts:447
+#: src/bot/commands/levels/import.ts:467
+msgid "Error Importing Data"
+msgstr "Error Importing Data"
+
+#: src/bot-staff/commands/forwarder.ts:102
+msgid "Error: Missing bot information."
+msgstr "Error: Missing bot information."
+
+#: src/settings/GUILD_SETTINGS.ts:896
+msgid "Errors"
+msgstr "Errors"
+
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:33
+msgid "Every 3 days"
+msgstr "Every 3 days"
+
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:27
+msgid "Every day"
+msgstr "Every day"
+
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:39
+msgid "Every week"
+msgstr "Every week"
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:137
+msgid "Exchanging OAuth code with backend"
+msgstr "Exchanging OAuth code with backend"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:133
+msgid "Executor"
+msgstr "Executor"
+
+#: src/bot-staff/commands/experiment.ts:91
+msgid "Experiment not found."
+msgstr "Experiment not found."
+
+#: src/web/pages/main/StatusPage.tsx:171
+msgid "Expired"
+msgstr "Expired"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:133
+msgid "Expires"
+msgstr "Expires"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:270
+msgid "Expires {0}"
+msgstr "Expires {0}"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:471
+msgid "Expires at"
+msgstr "Expires at"
+
+#: src/bot/commands/levels/export.ts:18
+msgid "export"
+msgstr "export"
+
+#: src/bot/commands/levels/export.ts:21
+msgid "Export your level data from {BOT_NAME}."
+msgstr "Export your level data from {BOT_NAME}."
+
+#: src/importers/KiaiImporter.ts:37
+#: src/importers/LurkrImporter.ts:30
+#: src/importers/PolarisImporter.ts:28
+#: src/importers/CakeyBotImporter.ts:29
+#: src/bot/importers/classes/CakeyBotImporter.ts:28
+#: src/bot/importers/classes/LurkrImporter.ts:29
+#: src/bot/importers/classes/KiaiImporter.ts:36
+#: src/bot/importers/classes/PolarisImporter.ts:27
+msgid "Export Your Leveling Information"
+msgstr "Export Your Leveling Information"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:219
+msgid "Failed to Add Leaderboard Role"
+msgstr "Failed to Add Leaderboard Role"
+
+#: src/web/pages/dashboard/applications/ApiApplicationKeySection.tsx:29
+msgid "Failed to copy API key"
+msgstr "Failed to copy API key"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:177
+msgid "Failed to copy authorize URL"
+msgstr "Failed to copy authorize URL"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:462
+msgid "Failed to create application"
+msgstr "Failed to create application"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:266
+msgid "Failed to Delete Leaderboard"
+msgstr "Failed to Delete Leaderboard"
+
+#: src/utils/isPublicInstance.ts:19
+msgid "Failed to fetch instance data"
+msgstr "Failed to fetch instance data"
+
+#: src/bot/commands/misc/about.ts:61
+msgid "Failed to fetch team data"
+msgstr "Failed to fetch team data"
+
+#: src/bot-staff/commands/debug.ts:73
+msgid "Failed to generate report. Please try again later."
+msgstr "Failed to generate report. Please try again later."
+
+#: src/web/pages/dashboard/DashboardIndexPage.tsx:117
+msgid "Failed to refresh server list."
+msgstr "Failed to refresh server list."
+
+#: src/web/pages/dashboard/applications/ApiApplicationKeySection.tsx:39
+msgid "Failed to regenerate API key"
+msgstr "Failed to regenerate API key"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:376
+msgid "Failed to Remove Leaderboard Role"
+msgstr "Failed to Remove Leaderboard Role"
+
+#: src/bot/commands/settings/rewards/remove.ts:42
+msgid "Failed to Remove Reward"
+msgstr "Failed to Remove Reward"
+
+#: src/web/components/UnsavedChanges.tsx:84
+msgid "Failed to save changes"
+msgstr "Failed to save changes"
+
+#: src/web/pages/main/StatusPage.tsx:97
+#: src/web/pages/main/StatusPage.tsx:105
+msgid "Fetching status"
+msgstr "Fetching status"
+
+#: src/bot/commands/levels/rank.ts:108
+msgid "fetching your PluralKit data. Is your system or fronters set to private? If so, {BOT_NAME} cannot access them."
+msgstr "fetching your PluralKit data. Is your system or fronters set to private? If so, {BOT_NAME} cannot access them."
+
+#: src/bot/commands/levels/import.ts:132
+msgid "file"
+msgstr "file"
+
+#: src/bot/components/leaderboardFindMe.ts:36
+msgid "Find Me"
+msgstr "Find Me"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:59
+msgid "First"
+msgstr "First"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:75
+msgid "First through Fifth"
+msgstr "First through Fifth"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:71
+msgid "First through Third"
+msgstr "First through Third"
+
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:39
+msgid "Five times a day"
+msgstr "Five times a day"
+
+#: src/bot/commands/settings/rewards/add-nickname.ts:16
+msgid "format"
+msgstr "format"
+
+#: src/bot/modals/customFormula.ts:191
+msgid "Formula Test Failed"
+msgstr "Formula Test Failed"
+
+#: src/bot-staff/commands/forwarder.ts:143
+msgid "Forwarder Control"
+msgstr "Forwarder Control"
+
+#: src/bot-staff/commands/forwarder.ts:273
+msgid "Forwarder Control Confirmation"
+msgstr "Forwarder Control Confirmation"
+
+#: src/bot-staff/commands/forwarder.ts:169
+#: src/bot-staff/commands/forwarder.ts:238
+msgid "Forwarder Control Error"
+msgstr "Forwarder Control Error"
+
+#: src/bot/modals/customFormula.ts:211
+msgid "From now on, {BOT_NAME} will use your formula to calculate the amount of XP needed for a level. Here are some examples based on your formula:"
+msgstr "From now on, {BOT_NAME} will use your formula to calculate the amount of XP needed for a level. Here are some examples based on your formula:"
+
+#: src/importers/TatsuImporter.ts:25
+#: src/bot/importers/classes/TatsuImporter.ts:24
+msgid "Generate An API Key"
+msgstr "Generate An API Key"
+
+#: src/jobs/autoLeaderboard.ts:104
+msgid "Generating automatic leaderboard..."
+msgstr "Generating automatic leaderboard..."
+
+#: src/web/pages/main/premium/PremiumPage.tsx:92
+msgid "Get access to exclusive, powerful features designed to take your community to the next level, with Kiai. From advanced customization options to priority support, Kiai Premium has it all!"
+msgstr "Get access to exclusive, powerful features designed to take your community to the next level, with Kiai. From advanced customization options to priority support, Kiai Premium has it all!"
+
+#: src/bot/commands/misc/about.ts:17
+msgid "Get information about the bot."
+msgstr "Get information about the bot."
+
+#: src/bot/commands/levels/rank.ts:524
+msgid "Get User Rank"
+msgstr "Get User Rank"
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:70
+msgid "Go back"
+msgstr "Go back"
+
+#: src/web/components/TRPCErrorBoundary.tsx:52
+msgid "Go Back"
+msgstr "Go Back"
+
+#: src/web/pages/debug/DebugPage.tsx:133
+#: src/web/pages/debug/DebugPage.tsx:145
+msgid "Go Home"
+msgstr "Go Home"
+
+#: src/web/components/TRPCErrorBoundary.tsx:63
+#: src/web/components/TRPCErrorBoundary.tsx:91
+#: src/web/components/TRPCErrorBoundary.tsx:118
+msgid "Go to Dashboard"
+msgstr "Go to Dashboard"
+
+#: src/importers/EngaugeImporter.ts:26
+#: src/bot/importers/classes/EngaugeImporter.ts:25
+msgid "Go to your Engauge dashboard and make sure that your Site Visibility is set to `Visible to anyone with the site link`"
+msgstr "Go to your Engauge dashboard and make sure that your Site Visibility is set to `Visible to anyone with the site link`"
+
+#: src/importers/LurkrImporter.ts:31
+#: src/bot/importers/classes/LurkrImporter.ts:30
+msgid "Go to your Lurkr Dashboard > Danger Zone > Download Leveling Data."
+msgstr "Go to your Lurkr Dashboard > Danger Zone > Download Leveling Data."
+
+#: src/importers/Mee6Importer.ts:26
+#: src/bot/importers/classes/Mee6Importer.ts:25
+msgid "Go to your MEE6 Dashboard > Leaderboard > Enable \"Make my server's leaderboard public\". If your server has a MEE6 premium vanity URL set in your leaderboard settings, remove it to continue."
+msgstr "Go to your MEE6 Dashboard > Leaderboard > Enable \"Make my server's leaderboard public\". If your server has a MEE6 premium vanity URL set in your leaderboard settings, remove it to continue."
+
+#: src/importers/PolarisImporter.ts:29
+#: src/bot/importers/classes/PolarisImporter.ts:28
+msgid "Go to your Polaris Dashboard > Data > Download as .json."
+msgstr "Go to your Polaris Dashboard > Data > Download as .json."
+
+#: src/web/pages/debug/DebugPage.tsx:150
+msgid "Guild {guildId}"
+msgstr "Guild {guildId}"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:610
+msgid "Guild ID"
+msgstr "Guild ID"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:325
+msgid "Guild ID is already allowed"
+msgstr "Guild ID is already allowed"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:320
+msgid "Guild ID must be a valid Discord snowflake"
+msgstr "Guild ID must be a valid Discord snowflake"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:331
+msgid "Guild limit reached ({0} max)"
+msgstr "Guild limit reached ({0} max)"
+
+#: src/web/pages/dashboard/Setting.tsx:203
+msgid "Hours"
+msgstr "Hours"
+
+#: src/settings/GUILD_SETTINGS.ts:21
+msgid "How long a user must wait between earning XP from messages."
+msgstr "How long a user must wait between earning XP from messages."
+
+#: src/settings/GUILD_SETTINGS.ts:292
+msgid "How long an XP drop will be available before it expires and can no longer be claimed."
+msgstr "How long an XP drop will be available before it expires and can no longer be claimed."
+
+#: src/bot/commands/settings/rewards/add-role.ts:60
+msgid "How long the role should be changed for (e.g. 1d, 3h, 2m)."
+msgstr "How long the role should be changed for (e.g. 1d, 3h, 2m)."
+
+#: src/bot/commands/levels/cooldown/set.ts:69
+msgid "How long this override lasts before expiring."
+msgstr "How long this override lasts before expiring."
+
+#: src/settings/GUILD_SETTINGS.ts:660
+msgid "How many consecutive active days are needed before earning streak bonus XP."
+msgstr "How many consecutive active days are needed before earning streak bonus XP."
+
+#: src/settings/GUILD_SETTINGS.ts:385
+msgid "How many reactions per user per day can earn XP."
+msgstr "How many reactions per user per day can earn XP."
+
+#: src/settings/GUILD_SETTINGS.ts:236
+msgid "How many times per day an XP drop should happen."
+msgstr "How many times per day an XP drop should happen."
+
+#: src/settings/GUILD_SETTINGS.ts:692
+msgid "How much bonus XP is earned each day while on a streak."
+msgstr "How much bonus XP is earned each day while on a streak."
+
+#: src/settings/GUILD_SETTINGS.ts:139
+msgid "How much XP is earned for each minute spent in a voice channel."
+msgstr "How much XP is earned for each minute spent in a voice channel."
+
+#: src/settings/GUILD_SETTINGS.ts:208
+msgid "How much XP is removed from each user when decay occurs."
+msgstr "How much XP is removed from each user when decay occurs."
+
+#: src/settings/GUILD_SETTINGS.ts:418
+msgid "How much XP the message author will earn when their message receives a reaction."
+msgstr "How much XP the message author will earn when their message receives a reaction."
+
+#: src/settings/GUILD_SETTINGS.ts:450
+msgid "How much XP the message author will earn when their message receives a super reaction."
+msgstr "How much XP the message author will earn when their message receives a super reaction."
+
+#: src/settings/GUILD_SETTINGS.ts:402
+msgid "How much XP the user who adds a reaction will earn."
+msgstr "How much XP the user who adds a reaction will earn."
+
+#: src/settings/GUILD_SETTINGS.ts:434
+msgid "How much XP the user who adds a super reaction will earn."
+msgstr "How much XP the user who adds a super reaction will earn."
+
+#: src/settings/GUILD_SETTINGS.ts:184
+msgid "How often XP should be removed (decayed) from users."
+msgstr "How often XP should be removed (decayed) from users."
+
+#: src/bot/structures/KiaiCommand.ts:138
+msgid "I need the {0} {1} to run this action."
+msgstr "I need the {0} {1} to run this action."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:443
+msgid "I need the Manage Roles permission to run this action."
+msgstr "I need the Manage Roles permission to run this action."
+
+#: src/bot/premadeMessages/settingsCategory.ts:54
+msgid "I'm not in the guild???"
+msgstr "I'm not in the guild???"
+
+#: src/bot/commands/settings/application.ts:43
+#: src/bot/commands/settings/application.ts:142
+msgid "id"
+msgstr "id"
+
+#: src/settings/GUILD_SETTINGS.ts:491
+msgid "If enabled, a congratulatory message will be sent when a user levels up."
+msgstr "If enabled, a congratulatory message will be sent when a user levels up."
+
+#: src/settings/GUILD_SETTINGS.ts:745
+msgid "If enabled, a separate monthly leaderboard will be available."
+msgstr "If enabled, a separate monthly leaderboard will be available."
+
+#: src/settings/GUILD_SETTINGS.ts:733
+msgid "If enabled, a separate weekly leaderboard will be available."
+msgstr "If enabled, a separate weekly leaderboard will be available."
+
+#: src/settings/GUILD_SETTINGS.ts:91
+msgid "If enabled, a user's XP will be reset when they are banned from the server."
+msgstr "If enabled, a user's XP will be reset when they are banned from the server."
+
+#: src/settings/GUILD_SETTINGS.ts:80
+msgid "If enabled, a user's XP will be reset when they leave or are kicked from the server."
+msgstr "If enabled, a user's XP will be reset when they leave or are kicked from the server."
+
+#: src/settings/GUILD_SETTINGS.ts:783
+msgid "If enabled, PluralKit proxy messages will count for XP."
+msgstr "If enabled, PluralKit proxy messages will count for XP."
+
+#: src/settings/GUILD_SETTINGS.ts:547
+msgid "If enabled, the leaderboard embed will display the profile picture of the current first-place user as the thumbnail."
+msgstr "If enabled, the leaderboard embed will display the profile picture of the current first-place user as the thumbnail."
+
+#: src/settings/GUILD_SETTINGS.ts:525
+msgid "If enabled, the rank card will display the level at which the user will receive their next role reward."
+msgstr "If enabled, the rank card will display the level at which the user will receive their next role reward."
+
+#: src/settings/GUILD_SETTINGS.ts:536
+msgid "If enabled, the rank card will display total XP. If disabled, it will show XP progress within the current level (e.g. 0/50)."
+msgstr "If enabled, the rank card will display total XP. If disabled, it will show XP progress within the current level (e.g. 0/50)."
+
+#: src/settings/GUILD_SETTINGS.ts:757
+msgid "If enabled, the weekly leaderboard resets on Monday instead of Sunday."
+msgstr "If enabled, the weekly leaderboard resets on Monday instead of Sunday."
+
+#: src/settings/GUILD_SETTINGS.ts:467
+msgid "If enabled, users will receive all reward roles they have enough XP for, instead of just the highest one."
+msgstr "If enabled, users will receive all reward roles they have enough XP for, instead of just the highest one."
+
+#: src/bot/premadeMessages/error.ts:85
+#: src/bot/premadeMessages/error.ts:93
+msgid "If the problem persists, please join the support server and contact the staff."
+msgstr "If the problem persists, please join the support server and contact the staff."
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:188
+msgid "If you aren't in our support server, you can join it by clicking here."
+msgstr "If you aren't in our support server, you can join it by clicking here."
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:65
+msgid "If you did not receive a DM or need any assistance, please join our support server by clicking here and we'll be happy to help!"
+msgstr "If you did not receive a DM or need any assistance, please join our support server by clicking here and we'll be happy to help!"
+
+#: src/bot/modals/levelUpMessage.ts:71
+msgid "Image"
+msgstr "Image"
+
+#: src/bot/commands/levels/import.ts:152
+msgid "import"
+msgstr "import"
+
+#: src/bot/commands/levels/import.ts:156
+msgid "Import XP data from another bot. This may take a long time for large servers."
+msgstr "Import XP data from another bot. This may take a long time for large servers."
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:16
+msgid "Initializing Activity bootstrap"
+msgstr "Initializing Activity bootstrap"
+
+#: src/settings/GUILD_SETTINGS.ts:182
+#: src/bot/modals/xpDecayInterval.ts:37
+msgid "Interval"
+msgstr "Interval"
+
+#: src/bot/commands/levels/leaderboard.ts:121
+msgid "Invalid"
+msgstr "Invalid"
+
+#: src/bot-staff/commands/set.ts:149
+#: src/bot-staff/commands/set.ts:224
+msgid "Invalid boolean"
+msgstr "Invalid boolean"
+
+#: src/bot/commands/levels/drop.ts:74
+msgid "Invalid Channel Type"
+msgstr "Invalid Channel Type"
+
+#: src/bot/modals/levelUpMessage.ts:164
+msgid "Invalid Color Provided"
+msgstr "Invalid Color Provided"
+
+#: src/bot/commands/levels/multiplier/set.ts:94
+msgid "Invalid Date"
+msgstr "Invalid Date"
+
+#: src/bot/commands/levels/cooldown/set.ts:89
+#: src/bot/commands/levels/cooldown/set.ts:105
+msgid "Invalid Duration"
+msgstr "Invalid Duration"
+
+#: src/bot/commands/levels/import.ts:283
+msgid "Invalid File"
+msgstr "Invalid File"
+
+#: src/bot/modals/customFormula.ts:111
+msgid "Invalid Formula"
+msgstr "Invalid Formula"
+
+#: src/bot-staff/commands/request-access.ts:46
+msgid "Invalid Guild ID"
+msgstr "Invalid Guild ID"
+
+#: src/bot/modals/levelUpMessage.ts:245
+msgid "Invalid Image Provided"
+msgstr "Invalid Image Provided"
+
+#: src/bot-staff/commands/set.ts:142
+#: src/bot-staff/commands/set.ts:217
+msgid "Invalid number"
+msgstr "Invalid number"
+
+#: src/bot-staff/commands/generate-code.ts:58
+msgid "Invalid options"
+msgstr "Invalid options"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:158
+#: src/bot/commands/settings/rewards/add-role.ts:79
+msgid "Invalid Role"
+msgstr "Invalid Role"
+
+#: src/bot/modals/levelUpMessage.ts:260
+msgid "Invalid Thumbnail Provided"
+msgstr "Invalid Thumbnail Provided"
+
+#: src/bot/commands/levels/leaderboard.ts:118
+msgid "Invalid time interval. Please use the options provided in the autocomplete."
+msgstr "Invalid time interval. Please use the options provided in the autocomplete."
+
+#: src/bot-staff/commands/set.ts:64
+#: src/bot-staff/commands/generate-code.ts:66
+#: src/bot/commands/levels/multiplier/set.ts:163
+#: src/bot/commands/levels/cooldown/clear.ts:82
+#: src/bot/commands/levels/multiplier/clear.ts:113
+#: src/bot/commands/levels/cooldown/set.ts:152
+msgid "Invalid type"
+msgstr "Invalid type"
+
+#: src/bot/modals/editSettingText.ts:143
+#: src/bot/modals/editSettingText.ts:164
+#: src/bot/modals/editSettingText.ts:186
+#: src/bot/modals/editSettingText.ts:211
+msgid "Invalid Value"
+msgstr "Invalid Value"
+
+#: src/bot/commands/misc/premium.ts:106
+msgid "Join our Support Server"
+msgstr "Join our Support Server"
+
+#: src/web/pages/main/MarketingPage.tsx:76
+#: src/web/pages/main/MarketingPage.tsx:93
+#: src/web/pages/main/StatusPage.tsx:187
+msgid "Kiai"
+msgstr "Kiai"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:376
+msgid "Kiai Changelog"
+msgstr "Kiai Changelog"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:148
+msgid "Kiai is not above this role on the role list, and cannot assign this role to members. Give Kiai a higher role or move its role above all your level-related roles."
+msgstr "Kiai is not above this role on the role list, and cannot assign this role to members. Give Kiai a higher role or move its role above all your level-related roles."
+
+#: src/web/pages/main/MarketingPage.tsx:64
+msgid "Kiai is so cool 😎"
+msgstr "Kiai is so cool 😎"
+
+#: src/web/pages/main/MarketingPage.tsx:31
+msgid "Kiai logo"
+msgstr "Kiai logo"
+
+#: src/web/pages/main/MarketingPage.tsx:42
+msgid "Kiai makes leveling easy and customizable, so you can effortlessly customize your community's leveling system without wasting time."
+msgstr "Kiai makes leveling easy and customizable, so you can effortlessly customize your community's leveling system without wasting time."
+
+#: src/web/pages/main/premium/PremiumPage.tsx:89
+msgid "Kiai Premium"
+msgstr "Kiai Premium"
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:39
+msgid "Kiai Server Premium"
+msgstr "Kiai Server Premium"
+
+#: src/bot/commands/misc/about.ts:60
+msgid "Kiai Team"
+msgstr "Kiai Team"
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:37
+msgid "Kiai User Premium"
+msgstr "Kiai User Premium"
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:35
+msgid "Kiai User Premium as a gift"
+msgstr "Kiai User Premium as a gift"
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:40
+msgid "Kiai Whitelabel"
+msgstr "Kiai Whitelabel"
+
+#: src/jobs/autoLeaderboard.ts:149
+msgid "Last updated: {timestamp}"
+msgstr "Last updated: {timestamp}"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:227
+#: src/bot/commands/levels/leaderboard.ts:33
+msgid "leaderboard"
+msgstr "leaderboard"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:200
+#: src/bot/commands/levels/leaderboard.ts:168
+msgid "Leaderboard Disabled"
+msgstr "Leaderboard Disabled"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:230
+msgid "Leaderboard Role Added"
+msgstr "Leaderboard Role Added"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:387
+msgid "Leaderboard Role Removed"
+msgstr "Leaderboard Role Removed"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:288
+msgid "Leaderboard Roles"
+msgstr "Leaderboard Roles"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:184
+#: src/bot/commands/levels/leaderboard.ts:151
+msgid "Leaderboard Unavailable"
+msgstr "Leaderboard Unavailable"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:507
+msgid "leaderboard-roles"
+msgstr "leaderboard-roles"
+
+#: src/bot/modals/editSettingText.ts:107
+msgid "Leave blank to clear setting."
+msgstr "Leave blank to clear setting."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:567
+msgid "Leave empty to keep the current token."
+msgstr "Leave empty to keep the current token."
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:419
+msgid "Leave empty to use default Discord avatar."
+msgstr "Leave empty to use default Discord avatar."
+
+#: src/bot/commands/levels/multiplier/set.ts:71
+#: src/bot/commands/levels/cooldown/set.ts:66
+msgid "length"
+msgstr "length"
+
+#: src/bot/commands/settings/rewards/add-money.ts:26
+#: src/bot/commands/settings/rewards/add-nickname.ts:25
+#: src/bot/commands/settings/rewards/add-message.ts:22
+#: src/bot/commands/settings/rewards/add-role.ts:27
+#: src/bot/commands/settings/levelUpMessages.ts:33
+#: src/bot/commands/settings/levelUpMessages.ts:78
+#: src/bot/commands/levels/xp/add.ts:39
+#: src/bot/commands/levels/xp/set.ts:38
+#: src/bot/commands/levels/xp/remove.ts:39
+msgid "level"
+msgstr "level"
+
+#: src/bot/commands/levels/rank.ts:316
+msgid "Level"
+msgstr "Level"
+
+#: src/bot/commands/settings/levelUpMessages.ts:234
+msgid "Level {0}"
+msgstr "Level {0}"
+
+#: src/bot/modals/customFormula.ts:179
+msgid "Level {0}: {1} XP -> {2} XP (decreased by {3}%)"
+msgstr "Level {0}: {1} XP -> {2} XP (decreased by {3}%)"
+
+#: src/bot/modals/customFormula.ts:177
+msgid "Level {0}: {1} XP -> {2} XP (increased by {3}%)"
+msgstr "Level {0}: {1} XP -> {2} XP (increased by {3}%)"
+
+#: src/bot/modals/customFormula.ts:180
+msgid "Level {0}: {1} XP -> {2} XP (remained the same)"
+msgstr "Level {0}: {1} XP -> {2} XP (remained the same)"
+
+#: src/bot/modals/customFormula.ts:167
+msgid "Level {0}: {statusText}"
+msgstr "Level {0}: {statusText}"
+
+#: src/bot/modals/customFormula.ts:153
+msgid "Level {0}: Unknown"
+msgstr "Level {0}: Unknown"
+
+#: src/settings/GUILD_SETTINGS.ts:62
+msgid "Level Cap"
+msgstr "Level Cap"
+
+#: src/settings/GUILD_SETTINGS.ts:73
+msgid "Level cap must be greater than 0."
+msgstr "Level cap must be greater than 0."
+
+#: src/settings/GUILD_SETTINGS.ts:478
+msgid "Level Up Channel"
+msgstr "Level Up Channel"
+
+#: src/bot/commands/settings/levelUpMessages.ts:116
+msgid "Level Up Message Cleared"
+msgstr "Level Up Message Cleared"
+
+#: src/bot/commands/settings/levelUpMessages.ts:208
+#: src/bot/commands/levels/import.ts:632
+msgid "Level Up Messages"
+msgstr "Level Up Messages"
+
+#: src/bot/commands/settings/rewards/list.ts:34
+msgid "Level Up Rewards"
+msgstr "Level Up Rewards"
+
+#: src/web/pages/main/premium/PremiumPage.tsx:88
+msgid "Level up your community even more, with"
+msgstr "Level up your community even more, with"
+
+#: src/bot/commands/settings/levelUpMessages.ts:250
+msgid "level-up-messages"
+msgstr "level-up-messages"
+
+#: src/web/pages/main/MarketingPage.tsx:78
+msgid "leveled up to Level 100 🔥"
+msgstr "leveled up to Level 100 🔥"
+
+#: src/web/pages/main/MarketingPage.tsx:37
+msgid "leveling"
+msgstr "leveling"
+
+#: src/bot/commands/levels/import.ts:362
+#: src/bot/commands/levels/import.ts:611
+msgid "Leveling Data"
+msgstr "Leveling Data"
+
+#: src/bot/commands/levels/import.ts:376
+#: src/bot/commands/levels/import.ts:604
+msgid "Leveling Formula"
+msgstr "Leveling Formula"
+
+#: src/settings/CATEGORIES.ts:62
+msgid "Leveling Settings"
+msgstr "Leveling Settings"
+
+#: src/bot/commands/levels/leaderboard.ts:280
+msgid "Levels Leaderboard"
+msgstr "Levels Leaderboard"
+
+#: src/web/components/BreakpointIndicator.tsx:17
+msgid "lg"
+msgstr "lg"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:262
+#: src/bot/commands/settings/application.ts:210
+#: src/bot/commands/settings/rewards/list.ts:11
+#: src/bot/commands/settings/levelUpMessages.ts:184
+#: src/bot/commands/levels/multiplier/list.ts:13
+#: src/bot/commands/levels/cooldown/list.ts:14
+msgid "list"
+msgstr "list"
+
+#: src/bot/commands/levels/cooldown/list.ts:17
+msgid "List active cooldown overrides."
+msgstr "List active cooldown overrides."
+
+#: src/bot/commands/settings/application.ts:214
+msgid "List all authorized third-party applications in your server."
+msgstr "List all authorized third-party applications in your server."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:265
+msgid "List all leaderboard role rewards on the server."
+msgstr "List all leaderboard role rewards on the server."
+
+#: src/bot/commands/settings/levelUpMessages.ts:187
+msgid "List all level up messages on the server."
+msgstr "List all level up messages on the server."
+
+#: src/bot/commands/settings/rewards/list.ts:14
+msgid "List all rewards on the server."
+msgstr "List all rewards on the server."
+
+#: src/bot/commands/levels/multiplier/list.ts:16
+msgid "List the active multipliers."
+msgstr "List the active multipliers."
+
+#: src/web/pages/main/StatusPage.tsx:150
+msgid "Live status unavailable"
+msgstr "Live status unavailable"
+
+#: src/web/pages/main/StatusPage.tsx:147
+msgid "Loading live status..."
+msgstr "Loading live status..."
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:74
+msgid "Loading production Discord client id"
+msgstr "Loading production Discord client id"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:240
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:180
+#: src/web/pages/authorize/AuthorizeView.tsx:48
+msgid "Loading..."
+msgstr "Loading..."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:141
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:442
+msgid "Locked"
+msgstr "Locked"
+
+#: src/web/components/TRPCErrorBoundary.tsx:40
+msgid "Log In"
+msgstr "Log In"
+
+#: src/settings/CATEGORIES.ts:69
+msgid "Logging Channels"
+msgstr "Logging Channels"
+
+#: src/web/components/sidebar/userMenu.tsx:79
+msgid "Logout"
+msgstr "Logout"
+
+#: src/web/pages/main/StatusPage.tsx:73
+msgid "Main bot"
+msgstr "Main bot"
+
+#: src/settings/GUILD_SETTINGS.ts:909
+msgid "Make all interactions ephemeral"
+msgstr "Make all interactions ephemeral"
+
+#: src/bot/modals/levelUpMessage.ts:257
+msgid "Make sure you are using a valid image URL after placeholders are replaced (or leave it blank to not have a thumbnail)."
+msgstr "Make sure you are using a valid image URL after placeholders are replaced (or leave it blank to not have a thumbnail)."
+
+#: src/bot/modals/levelUpMessage.ts:242
+msgid "Make sure you are using a valid image URL after placeholders are replaced (or leave it blank to not have an image)."
+msgstr "Make sure you are using a valid image URL after placeholders are replaced (or leave it blank to not have an image)."
+
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:40
+msgid "Make XP drops happen five times a day"
+msgstr "Make XP drops happen five times a day"
+
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:28
+msgid "Make XP drops happen once a day"
+msgstr "Make XP drops happen once a day"
+
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:34
+msgid "Make XP drops happen three times a day"
+msgstr "Make XP drops happen three times a day"
+
+#: src/importers/Mee6Importer.ts:25
+#: src/bot/importers/classes/Mee6Importer.ts:24
+msgid "Make Your Leaderboard Public"
+msgstr "Make Your Leaderboard Public"
+
+#: src/importers/EngaugeImporter.ts:25
+#: src/bot/importers/classes/EngaugeImporter.ts:24
+msgid "Make Your Site Public"
+msgstr "Make Your Site Public"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:306
+msgid "Manage Bot"
+msgstr "Manage Bot"
+
+#: src/bot/commands/settings/application.ts:269
+msgid "Manage external applications in your server."
+msgstr "Manage external applications in your server."
+
+#: src/bot/commands/misc/premium.ts:21
+msgid "Manage or purchase your premium subscriptions."
+msgstr "Manage or purchase your premium subscriptions."
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:69
+#: src/web/pages/dashboard/DashboardSidebar.tsx:130
+msgid "Manage Premium"
+msgstr "Manage Premium"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:117
+#: src/bot/premadeMessages/settingsCategory.ts:72
+msgid "Manage Server"
+msgstr "Manage Server"
+
+#: src/bot/commands/misc/premium.ts:102
+msgid "Manage Subscriptions"
+msgstr "Manage Subscriptions"
+
+#: src/bot/commands/settings/levelUpMessages.ts:253
+msgid "Manage the level up messages for the server."
+msgstr "Manage the level up messages for the server."
+
+#: src/bot/commands/settings/rewards/index.ts:42
+msgid "Manage the rewards for the server."
+msgstr "Manage the rewards for the server."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:511
+msgid "Manage the roles members get when reaching a certain position on the leaderboard."
+msgstr "Manage the roles members get when reaching a certain position on the leaderboard."
+
+#: src/bot/commands/levels/xp/index.ts:24
+msgid "Manage the XP of a user or users with a role."
+msgstr "Manage the XP of a user or users with a role."
+
+#: src/bot/commands/levels/cooldown/index.ts:20
+msgid "Manage XP cooldown overrides."
+msgstr "Manage XP cooldown overrides."
+
+#: src/bot/commands/levels/multiplier/index.ts:18
+msgid "Manage XP multipliers."
+msgstr "Manage XP multipliers."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:307
+msgid "Manage your automatically refreshing leaderboards."
+msgstr "Manage your automatically refreshing leaderboards."
+
+#: src/web/pages/dashboard/user/DashboardUserPreferencesPage.tsx:178
+#: src/bot/commands/settings/preferences.ts:12
+msgid "Manage your personal preferences."
+msgstr "Manage your personal preferences."
+
+#: src/settings/GUILD_SETTINGS.ts:831
+msgid "Manual XP Changes"
+msgstr "Manual XP Changes"
+
+#: src/bot/commands/levels/drop.ts:22
+msgid "Manually trigger an XP drop."
+msgstr "Manually trigger an XP drop."
+
+#: src/bot/commands/levels/rank.ts:360
+msgid "Max"
+msgstr "Max"
+
+#: src/settings/GUILD_SETTINGS.ts:384
+msgid "Max Daily Reactions Eligible for XP"
+msgstr "Max Daily Reactions Eligible for XP"
+
+#: src/settings/GUILD_SETTINGS.ts:272
+msgid "Maximum Time Between Drops"
+msgstr "Maximum Time Between Drops"
+
+#: src/settings/GUILD_SETTINGS.ts:323
+msgid "Maximum XP Amount"
+msgstr "Maximum XP Amount"
+
+#: src/settings/GUILD_SETTINGS.ts:46
+msgid "Maximum XP per Message"
+msgstr "Maximum XP per Message"
+
+#: src/web/components/BreakpointIndicator.tsx:16
+msgid "md"
+msgstr "md"
+
+#: src/bot/commands/levels/import.ts:612
+msgid "Members' levels and XP."
+msgstr "Members' levels and XP."
+
+#: src/bot/commands/settings/rewards/add-message.ts:15
+#: src/bot/commands/settings/levelUpMessages.ts:138
+msgid "message"
+msgstr "message"
+
+#: src/settings/GUILD_SETTINGS.ts:339
+#: src/bot/modals/levelUpMessage.ts:27
+msgid "Message"
+msgstr "Message"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:512
+msgid "Message Content Intent"
+msgstr "Message Content Intent"
+
+#: src/bot/commands/settings/levelUpMessages.ts:103
+msgid "Message Not Found"
+msgstr "Message Not Found"
+
+#: src/settings/CATEGORIES.ts:6
+#: src/settings/GUILD_SETTINGS.ts:7
+#: src/settings/GUILD_SETTINGS.ts:805
+msgid "Message XP"
+msgstr "Message XP"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:198
+msgid "Messages"
+msgstr "Messages"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:60
+#: src/bot/commands/levels/leaderboard.ts:58
+msgid "Messages Sent"
+msgstr "Messages Sent"
+
+#: src/bot/commands/levels/leaderboard.ts:282
+msgid "Messages Sent Leaderboard"
+msgstr "Messages Sent Leaderboard"
+
+#: src/bot/commands/levels/import.ts:633
+msgid "Messages sent when a member levels up."
+msgstr "Messages sent when a member levels up."
+
+#: src/settings/GUILD_SETTINGS.ts:658
+msgid "Minimum Days for Streak Bonus"
+msgstr "Minimum Days for Streak Bonus"
+
+#: src/settings/GUILD_SETTINGS.ts:195
+msgid "Minimum four hours, maximum 30 days"
+msgstr "Minimum four hours, maximum 30 days"
+
+#: src/settings/GUILD_SETTINGS.ts:254
+msgid "Minimum Time Between Drops"
+msgstr "Minimum Time Between Drops"
+
+#: src/settings/GUILD_SETTINGS.ts:153
+msgid "Minimum Users Required to Gain XP"
+msgstr "Minimum Users Required to Gain XP"
+
+#: src/settings/GUILD_SETTINGS.ts:307
+msgid "Minimum XP Amount"
+msgstr "Minimum XP Amount"
+
+#: src/settings/GUILD_SETTINGS.ts:674
+msgid "Minimum XP per Day Required"
+msgstr "Minimum XP per Day Required"
+
+#: src/settings/GUILD_SETTINGS.ts:30
+msgid "Minimum XP per Message"
+msgstr "Minimum XP per Message"
+
+#: src/web/pages/dashboard/Setting.tsx:201
+msgid "Minutes"
+msgstr "Minutes"
+
+#: src/bot/structures/KiaiCommand.ts:104
+#: src/bot/structures/KiaiCommand.ts:118
+#: src/bot/structures/KiaiCommand.ts:145
+#: src/bot/structures/KiaiCommand.ts:158
+#: src/bot/premadeMessages/settingsCategory.ts:65
+#: src/bot/commands/settings/leaderboardRoles.ts:117
+#: src/bot/commands/settings/leaderboardRoles.ts:130
+#: src/bot/commands/settings/leaderboardRoles.ts:147
+#: src/bot/commands/settings/leaderboardRoles.ts:278
+#: src/bot/commands/settings/leaderboardRoles.ts:426
+#: src/bot/commands/settings/leaderboardRoles.ts:442
+#: src/bot/commands/levels/import.ts:170
+#: src/bot/commands/levels/xp/prune.ts:157
+msgid "Missing Permissions"
+msgstr "Missing Permissions"
+
+#: src/bot/commands/settings/rewards/add-money.ts:63
+msgid "Missing Unbelievaboat"
+msgstr "Missing Unbelievaboat"
+
+#: src/bot/commands/settings/rewards/add-money.ts:72
+msgid "Missing Unbelievaboat Permissions"
+msgstr "Missing Unbelievaboat Permissions"
+
+#: src/bot/rewards/util/RewardUtil.ts:35
+#: src/bot/rewards/util/RewardUtil.ts:109
+msgid "Money: {0} at level {1}{requiredRole}."
+msgstr "Money: {0} at level {1}{requiredRole}."
+
+#: src/settings/GUILD_SETTINGS.ts:743
+msgid "Monthly Leaderboards"
+msgstr "Monthly Leaderboards"
+
+#: src/web/pages/dashboard/Setting.tsx:209
+msgid "Months"
+msgstr "Months"
+
+#: src/bot/commands/levels/multiplier/index.ts:17
+msgid "multiplier"
+msgstr "multiplier"
+
+#: src/bot/commands/levels/multiplier/clear.ts:106
+msgid "Multiplier Cleared"
+msgstr "Multiplier Cleared"
+
+#: src/bot/commands/levels/multiplier/clear.ts:140
+#: src/bot/commands/levels/multiplier/clear.ts:178
+msgid "Multiplier Not Found"
+msgstr "Multiplier Not Found"
+
+#: src/bot/commands/levels/multiplier/set.ts:157
+msgid "Multiplier Set"
+msgstr "Multiplier Set"
+
+#: src/bot/commands/levels/import.ts:618
+msgid "Multipliers"
+msgstr "Multipliers"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:501
+msgid "Mute bot replies"
+msgstr "Mute bot replies"
+
+#: src/web/components/sidebar/userMenu.tsx:54
+msgid "My Servers"
+msgstr "My Servers"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:182
+msgid "N/A"
+msgstr "N/A"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:530
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:385
+msgid "Name"
+msgstr "Name"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:204
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:128
+msgid "Name cannot be empty"
+msgstr "Name cannot be empty"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:178
+msgid "Need help from support?"
+msgstr "Need help from support?"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:150
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:475
+msgid "Never"
+msgstr "Never"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:323
+msgid "New Application"
+msgstr "New Application"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:204
+#: src/bot/components/leaderboardNav.ts:40
+msgid "Next"
+msgstr "Next"
+
+#: src/bot/commands/levels/rank.ts:436
+msgid "Next Role Reward: Lv. {nextRoleRewardLevel}"
+msgstr "Next Role Reward: Lv. {nextRoleRewardLevel}"
+
+#: src/settings/GUILD_SETTINGS.ts:511
+msgid "Nickname Format"
+msgstr "Nickname Format"
+
+#: src/bot/rewards/util/RewardUtil.ts:51
+#: src/bot/rewards/util/RewardUtil.ts:117
+msgid "Nickname Format at level {0}{requiredRole}."
+msgstr "Nickname Format at level {0}{requiredRole}."
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:198
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:349
+msgid "No"
+msgstr "No"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:114
+msgid "No API applications found"
+msgstr "No API applications found"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:120
+msgid "No audit log entries found"
+msgstr "No audit log entries found"
+
+#: src/bot/commands/levels/multiplier/clear.ts:74
+msgid "No Channel Multipliers"
+msgstr "No Channel Multipliers"
+
+#: src/web/components/ChannelSelect.tsx:225
+msgid "No channels or categories found."
+msgstr "No channels or categories found."
+
+#: src/bot/commands/levels/cooldown/clear.ts:63
+#: src/bot/commands/levels/cooldown/list.ts:28
+msgid "No Cooldown Overrides"
+msgstr "No Cooldown Overrides"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:122
+msgid "No entries in the last 30 days."
+msgstr "No entries in the last 30 days."
+
+#: src/bot-staff/commands/error.ts:36
+msgid "No error ID provided"
+msgstr "No error ID provided"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:583
+msgid "No guilds added yet."
+msgstr "No guilds added yet."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:455
+msgid "No Leaderboard Roles"
+msgstr "No Leaderboard Roles"
+
+#: src/bot/commands/settings/levelUpMessages.ts:218
+msgid "No level up messages have been set."
+msgstr "No level up messages have been set."
+
+#: src/bot/commands/levels/multiplier/list.ts:27
+msgid "No Multipliers"
+msgstr "No Multipliers"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:329
+msgid "No Recent Entries."
+msgstr "No Recent Entries."
+
+#: src/bot/commands/levels/multiplier/clear.ts:92
+msgid "No Role Multipliers"
+msgstr "No Role Multipliers"
+
+#: src/bot/commands/levels/import.ts:522
+msgid "No Role Rewards Detected"
+msgstr "No Role Rewards Detected"
+
+#: src/web/components/RoleSelect.tsx:213
+msgid "No roles found."
+msgstr "No roles found."
+
+#: src/web/components/UserSelect.tsx:163
+msgid "No user found."
+msgstr "No user found."
+
+#: src/bot/commands/levels/xp/prune.ts:70
+#: src/bot/commands/levels/xp/add.ts:117
+#: src/bot/commands/levels/xp/set.ts:122
+#: src/bot/commands/levels/xp/remove.ts:120
+#: src/bot/commands/levels/xp/reset.ts:78
+msgid "No Users Found"
+msgstr "No Users Found"
+
+#: src/bot/commands/levels/leaderboard.ts:344
+msgid "No users in this leaderboard, try chatting and gain some XP!"
+msgstr "No users in this leaderboard, try chatting and gain some XP!"
+
+#: src/bot/commands/levels/xp/add.ts:114
+#: src/bot/commands/levels/xp/set.ts:119
+#: src/bot/commands/levels/xp/remove.ts:117
+#: src/bot/commands/levels/xp/reset.ts:75
+msgid "No users were found for the provided query."
+msgstr "No users were found for the provided query."
+
+#: src/bot/commands/levels/xp/prune.ts:67
+msgid "No users were found to prune."
+msgstr "No users were found to prune."
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:315
+msgid "No Whitelabel Bot Assigned."
+msgstr "No Whitelabel Bot Assigned."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:110
+msgid "No whitelabel bots found"
+msgstr "No whitelabel bots found"
+
+#: src/bot/commands/levels/import.ts:554
+msgid "No, I'll set them up later"
+msgstr "No, I'll set them up later"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:117
+msgid "Not Active"
+msgstr "Not Active"
+
+#: src/web/components/TRPCErrorBoundary.tsx:59
+msgid "Not Found"
+msgstr "Not Found"
+
+#: src/web/pages/dashboard/Setting.tsx:150
+#: src/web/pages/dashboard/Setting.tsx:184
+#: src/web/pages/dashboard/Setting.tsx:265
+#: src/web/pages/dashboard/Setting.tsx:376
+#: src/utils/getSettingDescription.ts:77
+#: src/bot/kiaiEvents/settingsChanged.ts:45
+#: src/bot/components/settings/editSettings.ts:181
+msgid "Not set"
+msgstr "Not set"
+
+#: src/web/pages/debug/DebugPage.tsx:72
+msgid "Object"
+msgstr "Object"
+
+#: src/web/pages/main/StatusPage.tsx:169
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:182
+msgid "Offline"
+msgstr "Offline"
+
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:27
+msgid "Once a day"
+msgstr "Once a day"
+
+#: src/web/pages/main/StatusPage.tsx:167
+msgid "Online"
+msgstr "Online"
+
+#: src/bot/commands/settings/reset.ts:165
+msgid "Only reset XP and level data."
+msgstr "Only reset XP and level data."
+
+#: src/web/pages/dashboard/DashboardIndexPage.tsx:95
+msgid "Only servers where you have Administrator or Manage Server are shown here."
+msgstr "Only servers where you have Administrator or Manage Server are shown here."
+
+#: src/settings/GUILD_SETTINGS.ts:793
+msgid "Only Show Fronter in Rank"
+msgstr "Only Show Fronter in Rank"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:186
+msgid "Only the account paying for this server can access billing."
+msgstr "Only the account paying for this server can access billing."
+
+#: src/bot/commands/levels/xp/prune.ts:140
+msgid "Only the user who requested the action can use this button."
+msgstr "Only the user who requested the action can use this button."
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:171
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:181
+msgid "Open Billing Portal"
+msgstr "Open Billing Portal"
+
+#: src/bot/commands/misc/launch.ts:16
+msgid "Open the Kiai Dashboard for your server"
+msgstr "Open the Kiai Dashboard for your server"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:82
+msgid "Or paste server ID..."
+msgstr "Or paste server ID..."
+
+#: src/bot/commands/levels/import.ts:639
+msgid "Other Settings"
+msgstr "Other Settings"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:42
+#: src/web/pages/dashboard/DashboardSidebar.tsx:143
+msgid "Overview"
+msgstr "Overview"
+
+#: src/bot/commands/levels/leaderboard.ts:346
+msgid "Page {0} of {1}"
+msgstr "Page {0} of {1}"
+
+#: src/bot/commands/levels/leaderboard.ts:228
+msgid "Page {0} of {totalPages}"
+msgstr "Page {0} of {totalPages}"
+
+#: src/bot/components/leaderboardFindMe.ts:109
+#: src/bot/components/leaderboardNav.ts:92
+msgid "Page {page} of {totalPages}"
+msgstr "Page {page} of {totalPages}"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:141
+msgid "Paying Account"
+msgstr "Paying Account"
+
+#: src/bot/commands/levels/cooldown/set.ts:120
+msgid "Per-role cooldown overrides are a premium feature."
+msgstr "Per-role cooldown overrides are a premium feature."
+
+#: src/web/pages/authorize/AuthorizeView.tsx:118
+msgid "permission to continue."
+msgstr "permission to continue."
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:98
+msgid "Permissions"
+msgstr "Permissions"
+
+#: src/bot/commands/misc/ping.ts:12
+msgid "ping"
+msgstr "ping"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:447
+msgid "Ping"
+msgstr "Ping"
+
+#: src/web/pages/main/StatusPage.tsx:223
+#: src/web/pages/main/StatusPage.tsx:321
+msgid "Ping {0}ms"
+msgstr "Ping {0}ms"
+
+#: src/settings/USER_SETTINGS.ts:17
+msgid "Ping on Level Up"
+msgstr "Ping on Level Up"
+
+#: src/web/pages/main/StatusPage.tsx:224
+#: src/web/pages/main/StatusPage.tsx:322
+msgid "Ping unavailable"
+msgstr "Ping unavailable"
+
+#: src/bot/commands/levels/import.ts:568
+msgid "Please create your role rewards manually after the import. Import will resume in 10 seconds."
+msgstr "Please create your role rewards manually after the import. Import will resume in 10 seconds."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:221
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:142
+msgid "Please fix the highlighted fields"
+msgstr "Please fix the highlighted fields"
+
+#: src/web/components/TRPCErrorBoundary.tsx:39
+msgid "Please log in to continue."
+msgstr "Please log in to continue."
+
+#: src/bot/settings/customFlowHandlers/rankCardBackground.ts:119
+msgid "Please provide an image to use as the rank card background."
+msgstr "Please provide an image to use as the rank card background."
+
+#: src/bot/commands/levels/export.ts:32
+msgid "Please wait while {BOT_NAME} exports your XP and server data, this can take a while."
+msgstr "Please wait while {BOT_NAME} exports your XP and server data, this can take a while."
+
+#: src/settings/GUILD_SETTINGS.ts:781
+msgid "PluralKit Enabled"
+msgstr "PluralKit Enabled"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:51
+msgid "position"
+msgstr "position"
+
+#: src/bot/commands/settings/preferences.ts:9
+msgid "preferences"
+msgstr "preferences"
+
+#: src/web/pages/dashboard/user/DashboardUserPreferencesPage.tsx:175
+#: src/web/components/sidebar/userMenu.tsx:63
+#: src/bot/premadeMessages/settingsUser.ts:34
+msgid "Preferences"
+msgstr "Preferences"
+
+#: src/bot/commands/misc/premium.ts:18
+msgid "premium"
+msgstr "premium"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:77
+msgid "Premium"
+msgstr "Premium"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:271
+msgid "Premium Active"
+msgstr "Premium Active"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:69
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:110
+msgid "Premium Overview"
+msgstr "Premium Overview"
+
+#: src/bot/commands/levels/multiplier/set.ts:117
+#: src/bot/commands/levels/cooldown/set.ts:123
+msgid "Premium Required"
+msgstr "Premium Required"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:264
+msgid "Premium Status"
+msgstr "Premium Status"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:188
+#: src/bot/components/leaderboardNav.ts:40
+msgid "Previous"
+msgstr "Previous"
+
+#: src/utils/isPublicInstance.ts:23
+msgid "Private Instance, {0}"
+msgstr "Private Instance, {0}"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:296
+msgid "Profile Name"
+msgstr "Profile Name"
+
+#: src/settings/CATEGORIES.ts:75
+msgid "Proxy Messages"
+msgstr "Proxy Messages"
+
+#: src/bot/commands/levels/xp/prune.ts:24
+msgid "prune"
+msgstr "prune"
+
+#: src/bot/commands/levels/xp/prune.ts:28
+msgid "Prune the XP of one or more users who have left the server."
+msgstr "Prune the XP of one or more users who have left the server."
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:49
+msgid "Pruned {count} users"
+msgstr "Pruned {count} users"
+
+#: src/bot/commands/levels/xp/prune.ts:186
+msgid "Pruned {countLabel}"
+msgstr "Pruned {countLabel}"
+
+#: src/bot/commands/levels/xp/prune.ts:90
+msgid "Pruning {countLabel}"
+msgstr "Pruning {countLabel}"
+
+#: src/bot/commands/levels/xp/prune.ts:148
+msgid "Pruning..."
+msgstr "Pruning..."
+
+#: src/utils/isPublicInstance.ts:21
+msgid "Public Instance"
+msgstr "Public Instance"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:136
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:192
+#: src/bot/commands/misc/premium.ts:98
+msgid "Purchase Premium"
+msgstr "Purchase Premium"
+
+#: src/bot/commands/levels/rank.ts:52
+msgid "rank"
+msgstr "rank"
+
+#: src/settings/USER_SETTINGS.ts:36
+msgid "Rank Card Background"
+msgstr "Rank Card Background"
+
+#: src/bot/settings/customFlowHandlers/rankCardBackground.ts:109
+msgid "Rank card background setup canceled."
+msgstr "Rank card background setup canceled."
+
+#: src/bot/settings/customFlowHandlers/rankCardBackground.ts:101
+msgid "Rank card background setup timed out. Run the command again to try again."
+msgstr "Rank card background setup timed out. Run the command again to try again."
+
+#: src/settings/USER_SETTINGS.ts:65
+msgid "Rank Card Opacity"
+msgstr "Rank Card Opacity"
+
+#: src/settings/USER_SETTINGS.ts:46
+msgid "Rank Card Primary Color"
+msgstr "Rank Card Primary Color"
+
+#: src/settings/USER_SETTINGS.ts:55
+msgid "Rank Card Secondary Color"
+msgstr "Rank Card Secondary Color"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:168
+msgid "Rate"
+msgstr "Rate"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:433
+msgid "Rate limit"
+msgstr "Rate limit"
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:336
+msgid "Rate Limit"
+msgstr "Rate Limit"
+
+#: src/settings/CATEGORIES.ts:41
+#: src/settings/GUILD_SETTINGS.ts:372
+msgid "Reaction XP"
+msgstr "Reaction XP"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:170
+msgid "Recent Actions"
+msgstr "Recent Actions"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:325
+msgid "Recent Changes"
+msgstr "Recent Changes"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:101
+msgid "Recent moderation + settings activity for this server."
+msgstr "Recent moderation + settings activity for this server."
+
+#: src/bot/commands/misc/redeem.ts:11
+msgid "redeem"
+msgstr "redeem"
+
+#: src/bot/commands/misc/redeem.ts:14
+msgid "Redeem a magic code to unlock premium features."
+msgstr "Redeem a magic code to unlock premium features."
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:204
+msgid "Redirecting to dashboard"
+msgstr "Redirecting to dashboard"
+
+#: src/bot/commands/misc/referral.ts:13
+msgid "referral"
+msgstr "referral"
+
+#: src/bot/commands/misc/referral.ts:56
+msgid "Referral code {code} used successfully! Thank you for using {BOT_NAME}!"
+msgstr "Referral code {code} used successfully! Thank you for using {BOT_NAME}!"
+
+#: src/web/pages/main/StatusPage.tsx:157
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:78
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:82
+#: src/web/components/ChannelSelect.tsx:98
+#: src/web/components/ChannelSelect.tsx:285
+#: src/web/components/RoleSelect.tsx:93
+#: src/web/components/RoleSelect.tsx:263
+msgid "Refresh"
+msgstr "Refresh"
+
+#: src/web/pages/dashboard/DashboardIndexPage.tsx:115
+msgid "Refreshing servers..."
+msgstr "Refreshing servers..."
+
+#: src/web/pages/dashboard/applications/ApiApplicationKeySection.tsx:47
+msgid "Regenerating invalidates the previous key immediately."
+msgstr "Regenerating invalidates the previous key immediately."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:341
+#: src/bot/commands/settings/rewards/remove.ts:15
+#: src/bot/commands/levels/xp/remove.ts:17
+msgid "remove"
+msgstr "remove"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:602
+#: src/bot/components/settings/flows/rankCardBackground.ts:36
+#: src/bot/commands/settings/rewards/add-role.ts:49
+msgid "Remove"
+msgstr "Remove"
+
+#: src/bot/components/settings/removeSettingsValue.ts:34
+msgid "Remove {0} current {1}."
+msgstr "Remove {0} current {1}."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:344
+msgid "Remove a leaderboard role from the server."
+msgstr "Remove a leaderboard role from the server."
+
+#: src/bot/commands/settings/rewards/remove.ts:18
+msgid "Remove a reward from the server."
+msgstr "Remove a reward from the server."
+
+#: src/bot/commands/settings/application.ts:134
+msgid "Remove an authorized third-party application from using Kiai in your server."
+msgstr "Remove an authorized third-party application from using Kiai in your server."
+
+#: src/web/components/ChannelSelect.tsx:106
+msgid "Remove channel"
+msgstr "Remove channel"
+
+#: src/web/components/RoleSelect.tsx:101
+msgid "Remove role"
+msgstr "Remove role"
+
+#: src/bot/commands/levels/xp/remove.ts:20
+msgid "Remove XP from a user or users with a role."
+msgstr "Remove XP from a user or users with a role."
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:170
+msgid "Request support access"
+msgstr "Request support access"
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:119
+msgid "Requesting OAuth code from Discord"
+msgstr "Requesting OAuth code from Discord"
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:36
+msgid "required-role"
+msgstr "required-role"
+
+#: src/bot/commands/settings/reset.ts:245
+#: src/bot/commands/levels/xp/reset.ts:13
+msgid "reset"
+msgstr "reset"
+
+#: src/web/components/UnsavedChanges.tsx:73
+msgid "Reset"
+msgstr "Reset"
+
+#: src/bot/commands/settings/reset.ts:25
+msgid "Reset all settings and XP."
+msgstr "Reset all settings and XP."
+
+#: src/bot/commands/settings/reset.ts:180
+#: src/bot/components/reset.ts:27
+msgid "Reset All XP and Level Data"
+msgstr "Reset All XP and Level Data"
+
+#: src/bot/commands/settings/reset.ts:174
+msgid "Reset All XP and Level Data?"
+msgstr "Reset All XP and Level Data?"
+
+#: src/bot/commands/settings/reset.ts:47
+#: src/bot/commands/settings/reset.ts:57
+#: src/bot/components/reset.ts:26
+msgid "Reset All XP, Levels, and Settings"
+msgstr "Reset All XP, Levels, and Settings"
+
+#: src/bot/commands/settings/reset.ts:39
+msgid "Reset All XP, Levels, and Settings?"
+msgstr "Reset All XP, Levels, and Settings?"
+
+#: src/bot/commands/settings/reset.ts:93
+#: src/bot/commands/settings/reset.ts:201
+msgid "Reset canceled."
+msgstr "Reset canceled."
+
+#: src/bot/commands/settings/reset.ts:100
+msgid "Reset in Progress"
+msgstr "Reset in Progress"
+
+#: src/settings/GUILD_SETTINGS.ts:89
+msgid "Reset Member XP on Ban"
+msgstr "Reset Member XP on Ban"
+
+#: src/settings/GUILD_SETTINGS.ts:78
+msgid "Reset Member XP on Leave/Kick"
+msgstr "Reset Member XP on Leave/Kick"
+
+#: src/bot/commands/levels/import.ts:193
+msgid "Reset Needed for Leveling Import"
+msgstr "Reset Needed for Leveling Import"
+
+#: src/bot/commands/levels/xp/reset.ts:16
+msgid "Reset the XP of a user or users with a role."
+msgstr "Reset the XP of a user or users with a role."
+
+#: src/bot/commands/settings/reset.ts:248
+msgid "Resets XP and settings for this server."
+msgstr "Resets XP and settings for this server."
+
+#: src/bot/modals/customFormula.ts:252
+#: src/bot/modals/customFormula.ts:254
+#: src/bot/modals/customFormula.ts:256
+msgid "Result is not within the range of 1 to 100 million."
+msgstr "Result is not within the range of 1 to 100 million."
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:269
+msgid "Retry"
+msgstr "Retry"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:352
+#: src/bot/commands/settings/rewards/remove.ts:26
+msgid "reward"
+msgstr "reward"
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:64
+msgid "Reward Created"
+msgstr "Reward Created"
+
+#: src/bot/commands/settings/rewards/index.ts:39
+msgid "rewards"
+msgstr "rewards"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:42
+#: src/bot/commands/settings/rewards/add-role.ts:18
+#: src/bot/commands/levels/xp/add.ts:56
+#: src/bot/commands/levels/xp/set.ts:55
+#: src/bot/commands/levels/xp/remove.ts:59
+#: src/bot/commands/levels/xp/reset.ts:33
+msgid "role"
+msgstr "role"
+
+#: src/bot/commands/levels/multiplier/set.ts:50
+#: src/bot/commands/levels/cooldown/clear.ts:42
+#: src/bot/commands/levels/multiplier/clear.ts:49
+#: src/bot/commands/levels/cooldown/set.ts:46
+msgid "Role"
+msgstr "Role"
+
+#: src/bot/rewards/util/RewardUtil.ts:27
+#: src/bot/rewards/util/RewardUtil.ts:107
+msgid "Role {0}{1}{temporaryLength} at level {2}{requiredRole}"
+msgstr "Role {0}{1}{temporaryLength} at level {2}{requiredRole}"
+
+#: src/bot/commands/levels/cooldown/clear.ts:115
+msgid "Role cooldown override cleared."
+msgstr "Role cooldown override cleared."
+
+#: src/bot/commands/levels/cooldown/list.ts:64
+msgid "Role Cooldown Overrides"
+msgstr "Role Cooldown Overrides"
+
+#: src/bot/commands/levels/multiplier/set.ts:207
+msgid "Role for <@&{roleId}> multiplier set to {amount}x and expires {timestamp}."
+msgstr "Role for <@&{roleId}> multiplier set to {amount}x and expires {timestamp}."
+
+#: src/bot/commands/levels/multiplier/set.ts:208
+msgid "Role for <@&{roleId}> multiplier set to {amount}x."
+msgstr "Role for <@&{roleId}> multiplier set to {amount}x."
+
+#: src/bot/commands/levels/multiplier/clear.ts:188
+msgid "Role multiplier cleared."
+msgstr "Role multiplier cleared."
+
+#: src/bot/commands/levels/multiplier/list.ts:88
+msgid "Role Multipliers"
+msgstr "Role Multipliers"
+
+#: src/bot/commands/levels/import.ts:369
+#: src/bot/commands/levels/import.ts:597
+msgid "Role Rewards"
+msgstr "Role Rewards"
+
+#: src/web/components/RoleSelect.tsx:216
+msgid "Roles"
+msgstr "Roles"
+
+#: src/web/components/RoleSelect.tsx:88
+msgid "Roles are loaded from this server. Try refresh if it is new."
+msgstr "Roles are loaded from this server. Try refresh if it is new."
+
+#: src/bot/commands/levels/import.ts:598
+msgid "Roles given on level up."
+msgstr "Roles given on level up."
+
+#: src/bot/commands/levels/import.ts:626
+msgid "Roles/channels where members do not gain any XP."
+msgstr "Roles/channels where members do not gain any XP."
+
+#: src/bot/commands/levels/import.ts:619
+msgid "Roles/channels where members gain more XP than usual."
+msgstr "Roles/channels where members gain more XP than usual."
+
+#: src/importers/CakeyBotImporter.ts:30
+#: src/bot/importers/classes/CakeyBotImporter.ts:29
+msgid "Run {0} in your server to get the export file from CakeyBot, and then run this command again with the file attached."
+msgstr "Run {0} in your server to get the export file from CakeyBot, and then run this command again with the file attached."
+
+#: src/importers/KiaiImporter.ts:38
+#: src/bot/importers/classes/KiaiImporter.ts:37
+msgid "Run {0} in your server to get the export file from Kiai, and then run this command again with the file attached."
+msgstr "Run {0} in your server to get the export file from Kiai, and then run this command again with the file attached."
+
+#: src/importers/TatsuImporter.ts:26
+#: src/bot/importers/classes/TatsuImporter.ts:25
+msgid "Run {0} to generate an API key."
+msgstr "Run {0} to generate an API key."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:441
+msgid "Running"
+msgstr "Running"
+
+#: src/web/components/UnsavedChanges.tsx:96
+msgid "Save Changes"
+msgstr "Save Changes"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:270
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:194
+msgid "Saved"
+msgstr "Saved"
+
+#: src/web/pages/main/premium/PremiumPage.tsx:146
+msgid "Scales with your server size"
+msgstr "Scales with your server size"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:63
+msgid "Second"
+msgstr "Second"
+
+#: src/web/pages/dashboard/Setting.tsx:199
+msgid "Seconds"
+msgstr "Seconds"
+
+#: src/bot/components/settings/editSettingChannel.ts:44
+#: src/bot/commands/levels/multiplier/set.ts:229
+#: src/bot/commands/levels/multiplier/clear.ts:123
+msgid "Select a channel"
+msgstr "Select a channel"
+
+#: src/web/components/ChannelSelect.tsx:69
+msgid "Select a channel..."
+msgstr "Select a channel..."
+
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:23
+msgid "Select a number of drops per day"
+msgstr "Select a number of drops per day"
+
+#: src/bot/components/settings/editSettingRole.ts:37
+#: src/bot/commands/levels/multiplier/set.ts:178
+#: src/bot/commands/levels/cooldown/clear.ts:93
+#: src/bot/commands/levels/multiplier/clear.ts:163
+#: src/bot/commands/levels/cooldown/set.ts:167
+msgid "Select a role"
+msgstr "Select a role"
+
+#: src/web/components/RoleSelect.tsx:56
+msgid "Select a role..."
+msgstr "Select a role..."
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:162
+msgid "Select a server to generate an authorize URL"
+msgstr "Select a server to generate an authorize URL"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:68
+msgid "Select a server..."
+msgstr "Select a server..."
+
+#: src/bot/components/settings/editCategory.ts:23
+#: src/bot/components/settings/messageReactionsDailyMaxSelect.ts:30
+#: src/bot/components/settings/editSettings.ts:39
+msgid "Select a setting to edit."
+msgstr "Select a setting to edit."
+
+#: src/bot/components/settings/editSettingUser.ts:37
+msgid "Select a user"
+msgstr "Select a user"
+
+#: src/bot/components/settings/flows/xpDropClaimAction.ts:28
+msgid "Select an claim action"
+msgstr "Select an claim action"
+
+#: src/bot/components/settings/flows/xpDecayIntervalSelect.ts:23
+msgid "Select an interval"
+msgstr "Select an interval"
+
+#: src/web/components/ChannelSelect.tsx:217
+msgid "Select channels, type to search, or enter ID..."
+msgstr "Select channels, type to search, or enter ID..."
+
+#: src/bot/commands/settings/application.ts:82
+msgid "Select Permissions"
+msgstr "Select Permissions"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:53
+msgid "Select permissions, choose a server, then copy a direct authorize URL."
+msgstr "Select permissions, choose a server, then copy a direct authorize URL."
+
+#: src/web/components/RoleSelect.tsx:205
+msgid "Select roles, type to search, or enter ID..."
+msgstr "Select roles, type to search, or enter ID..."
+
+#: src/bot/commands/levels/import.ts:330
+msgid "Select the Information to Transfer"
+msgstr "Select the Information to Transfer"
+
+#: src/settings/GUILD_SETTINGS.ts:489
+msgid "Send Level Up Messages"
+msgstr "Send Level Up Messages"
+
+#: src/settings/USER_SETTINGS.ts:26
+msgid "Send Voting Related DMs"
+msgstr "Send Voting Related DMs"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:58
+#: src/bot/commands/levels/multiplier/set.ts:54
+#: src/bot/commands/levels/cooldown/clear.ts:46
+#: src/bot/commands/levels/multiplier/clear.ts:53
+#: src/bot/commands/levels/cooldown/set.ts:50
+msgid "Server"
+msgstr "Server"
+
+#: src/bot/commands/levels/cooldown/list.ts:43
+msgid "Server Cooldown"
+msgstr "Server Cooldown"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:232
+msgid "Server Icon"
+msgstr "Server Icon"
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:91
+msgid "Server ID must be a valid Discord snowflake."
+msgstr "Server ID must be a valid Discord snowflake."
+
+#: src/web/pages/dashboard/DashboardIndexPage.tsx:116
+msgid "Server list refreshed."
+msgstr "Server list refreshed."
+
+#: src/bot/commands/levels/multiplier/list.ts:72
+msgid "Server Multiplier"
+msgstr "Server Multiplier"
+
+#: src/web/pages/main/premium/PremiumPage.tsx:140
+msgid "Server Premium"
+msgstr "Server Premium"
+
+#: src/bot/premadeMessages/settingsMain.ts:29
+msgid "Server Settings"
+msgstr "Server Settings"
+
+#: src/bot/commands/levels/cooldown/clear.ts:77
+msgid "Server-wide cooldown cleared."
+msgstr "Server-wide cooldown cleared."
+
+#: src/bot/commands/levels/cooldown/list.ts:44
+msgid "Server-wide cooldown is set to {0}."
+msgstr "Server-wide cooldown is set to {0}."
+
+#: src/bot/commands/levels/cooldown/set.ts:147
+msgid "Server-wide cooldown set to {duration}."
+msgstr "Server-wide cooldown set to {duration}."
+
+#: src/bot/commands/levels/multiplier/clear.ts:107
+msgid "Server-wide multiplier cleared."
+msgstr "Server-wide multiplier cleared."
+
+#: src/bot/commands/levels/multiplier/list.ts:73
+msgid "Server-wide multiplier is set to {0}x."
+msgstr "Server-wide multiplier is set to {0}x."
+
+#: src/bot/commands/levels/multiplier/set.ts:158
+msgid "Server-wide multiplier set to {amount}x."
+msgstr "Server-wide multiplier set to {amount}x."
+
+#: src/bot/commands/levels/xp/set.ts:16
+#: src/bot/commands/levels/multiplier/set.ts:28
+#: src/bot/commands/levels/cooldown/set.ts:28
+msgid "set"
+msgstr "set"
+
+#: src/bot/modals/customFormula.ts:73
+#: src/bot/components/customFormula.ts:16
+msgid "Set a custom formula"
+msgstr "Set a custom formula"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:139
+msgid "Set ID, avatar, key settings, and start integrating."
+msgstr "Set ID, avatar, key settings, and start integrating."
+
+#: src/settings/CATEGORIES.ts:70
+msgid "Set logging channels for each log type."
+msgstr "Set logging channels for each log type."
+
+#: src/bot/commands/levels/multiplier/set.ts:31
+msgid "Set the multiplier for a user."
+msgstr "Set the multiplier for a user."
+
+#: src/bot/commands/levels/cooldown/set.ts:31
+msgid "Set the XP cooldown for a role or the server."
+msgstr "Set the XP cooldown for a role or the server."
+
+#: src/bot/commands/levels/xp/set.ts:19
+msgid "Set the XP of a user or users with a role."
+msgstr "Set the XP of a user or users with a role."
+
+#: src/bot/commands/settings/reset.ts:131
+#: src/bot/components/reset.ts:110
+msgid "Set up {BOT_NAME}"
+msgstr "Set up {BOT_NAME}"
+
+#: src/web/pages/dashboard/DashboardIndexPage.tsx:207
+msgid "Set up Kiai"
+msgstr "Set up Kiai"
+
+#: src/bot/modals/xpDecayInterval.ts:50
+#: src/bot/modals/xpDecayInterval.ts:54
+msgid "Set XP Decay Interval"
+msgstr "Set XP Decay Interval"
+
+#: src/bot/modals/xpDropAmount.ts:48
+#: src/bot/modals/xpDropAmount.ts:52
+msgid "Set XP Drop Amount"
+msgstr "Set XP Drop Amount"
+
+#: src/bot/commands/settings/settings.ts:11
+msgid "settings"
+msgstr "settings"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:54
+#: src/settings/GUILD_SETTINGS.ts:883
+msgid "Settings"
+msgstr "Settings"
+
+#: src/settings/CATEGORIES.ts:77
+msgid "Setup proxy messages from Tupperbox and PluralKit as valid XP messages."
+msgstr "Setup proxy messages from Tupperbox and PluralKit as valid XP messages."
+
+#: src/bot/commands/misc/ping.ts:128
+msgid "Shard {shardId}"
+msgstr "Shard {shardId}"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:463
+msgid "Sharding"
+msgstr "Sharding"
+
+#: src/settings/GUILD_SETTINGS.ts:545
+msgid "Show First Place Avatar on Leaderboard"
+msgstr "Show First Place Avatar on Leaderboard"
+
+#: src/settings/GUILD_SETTINGS.ts:523
+msgid "Show Next Role Reward on Rank Card"
+msgstr "Show Next Role Reward on Rank Card"
+
+#: src/settings/GUILD_SETTINGS.ts:534
+msgid "Show Total XP on Rank Card"
+msgstr "Show Total XP on Rank Card"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:177
+msgid "Showing {0}-{1}"
+msgstr "Showing {0}-{1}"
+
+#: src/web/components/ui/sidebar.tsx:210
+msgid "Sidebar"
+msgstr "Sidebar"
+
+#: src/web/components/BreakpointIndicator.tsx:14
+msgid "sm"
+msgstr "sm"
+
+#: src/web/pages/main/MarketingPage.tsx:38
+msgid "so you can level up your"
+msgstr "so you can level up your"
+
+#: src/web/pages/debug/DebugPage.tsx:131
+#: src/web/components/TRPCErrorBoundary.tsx:73
+#: src/web/components/TRPCErrorBoundary.tsx:86
+#: src/web/components/TRPCErrorBoundary.tsx:103
+#: src/web/components/TRPCErrorBoundary.tsx:116
+msgid "Something went wrong"
+msgstr "Something went wrong"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:81
+msgid "Something went wrong while loading your API applications. Please try again later."
+msgstr "Something went wrong while loading your API applications. Please try again later."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:77
+msgid "Something went wrong while loading your whitelabel bots. Please try again later."
+msgstr "Something went wrong while loading your whitelabel bots. Please try again later."
+
+#: src/web/pages/debug/DebugPage.tsx:132
+msgid "Something went wrong while trying to load your debug report. Error: {0}"
+msgstr "Something went wrong while trying to load your debug report. Error: {0}"
+
+#: src/bot/commands/levels/import.ts:53
+msgid "source"
+msgstr "source"
+
+#: src/settings/GUILD_SETTINGS.ts:619
+msgid "Specific users who will not earn any XP."
+msgstr "Specific users who will not earn any XP."
+
+#: src/settings/GUILD_SETTINGS.ts:465
+msgid "Stack Role Rewards"
+msgstr "Stack Role Rewards"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:496
+msgid "Start Bot"
+msgstr "Start Bot"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:115
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:328
+#: src/settings/GUILD_SETTINGS.ts:171
+#: src/settings/GUILD_SETTINGS.ts:224
+#: src/bot-staff/commands/ping.ts:121
+#: src/bot/commands/misc/ping.ts:126
+msgid "Status"
+msgstr "Status"
+
+#: src/web/pages/main/StatusPage.tsx:98
+#: src/web/pages/main/StatusPage.tsx:106
+msgid "Status backend unreachable"
+msgstr "Status backend unreachable"
+
+#: src/web/pages/main/StatusPage.tsx:163
+msgid "Status colors"
+msgstr "Status colors"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:496
+msgid "Stop Bot"
+msgstr "Stop Bot"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:140
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:441
+msgid "Stopped"
+msgstr "Stopped"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:146
+#: src/bot/commands/levels/leaderboard.ts:134
+msgid "Streaks Only Available for All-Time"
+msgstr "Streaks Only Available for All-Time"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:94
+msgid "Subscription details and billing access"
+msgstr "Subscription details and billing access"
+
+#: src/bot/commands/settings/rewards/remove.ts:54
+msgid "Success"
+msgstr "Success"
+
+#: src/bot/commands/settings/application.ts:117
+msgid ""
+"Successfully authorized {0} to use Kiai in your server with the following permissions:\n"
+"{1}"
+msgstr ""
+"Successfully authorized {0} to use Kiai in your server with the following permissions:\n"
+"{1}"
+
+#: src/bot/commands/settings/application.ts:171
+msgid "Successfully deauthorized {0} from using Kiai in your server."
+msgstr "Successfully deauthorized {0} from using Kiai in your server."
+
+#: src/bot/commands/levels/drop.ts:92
+msgid "Successfully dropped {amount} XP in <#{0}>"
+msgstr "Successfully dropped {amount} XP in <#{0}>"
+
+#: src/bot/commands/levels/export.ts:69
+msgid "Successfully exported data. We're sorry to see you go! We'd love to learn more about why you're switching from Kiai and how we can improve. If you have a moment, please take part in a short survey by using the button below."
+msgstr "Successfully exported data. We're sorry to see you go! We'd love to learn more about why you're switching from Kiai and how we can improve. If you have a moment, please take part in a short survey by using the button below."
+
+#: src/bot/commands/levels/xp/prune.ts:187
+msgid "Successfully pruned {countLabel} from {0}."
+msgstr "Successfully pruned {countLabel} from {0}."
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:134
+msgid "Summary"
+msgstr "Summary"
+
+#: src/bot/components/supportServer.ts:12
+#: src/bot/components/links.ts:21
+#: src/bot/commands/misc/about.ts:102
+msgid "Support Server"
+msgstr "Support Server"
+
+#: src/bot/commands/misc/premium.ts:59
+msgid "Support Us!"
+msgstr "Support Us!"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:407
+msgid "sync"
+msgstr "sync"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:410
+msgid "Sync all leaderboard role rewards on the server."
+msgstr "Sync all leaderboard role rewards on the server."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:494
+msgid "Syncing Complete"
+msgstr "Syncing Complete"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:482
+msgid "Syncing Leaderboard Roles"
+msgstr "Syncing Leaderboard Roles"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:153
+msgid "System"
+msgstr "System"
+
+#: src/bot-staff/commands/send-system-dm.ts:132
+msgid "System DM sent successfully."
+msgstr "System DM sent successfully."
+
+#: src/web/pages/main/StatusPage.tsx:142
+msgid "System Status"
+msgstr "System Status"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:163
+msgid "Take any actions on your behalf."
+msgstr "Take any actions on your behalf."
+
+#: src/bot/commands/levels/export.ts:62
+msgid "Take the survey"
+msgstr "Take the survey"
+
+#: src/jobs/tempRewards.ts:42
+#: src/jobs/tempRewards.ts:47
+msgid "Temporary role reward"
+msgstr "Temporary role reward"
+
+#: src/bot/commands/settings/rewards/add-role.ts:56
+msgid "temporary_length"
+msgstr "temporary_length"
+
+#: src/bot/commands/settings/reset.ts:132
+#: src/bot/components/reset.ts:111
+msgid ""
+"Thank you for choosing {0}, the next-generation Discord leveling bot.\n"
+"\n"
+"To get started, use {settingsCommandMention} to configure {BOT_NAME}'s leveling system. If you are coming from another leveling bot, you are likely able to import your old XP data with {importCommandMention}."
+msgstr ""
+"Thank you for choosing {0}, the next-generation Discord leveling bot.\n"
+"\n"
+"To get started, use {settingsCommandMention} to configure {BOT_NAME}'s leveling system. If you are coming from another leveling bot, you are likely able to import your old XP data with {importCommandMention}."
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:53
+msgid "Thanks!"
+msgstr "Thanks!"
+
+#: src/bot-staff/commands/blacklist.ts:73
+msgid "That guild is already blacklisted."
+msgstr "That guild is already blacklisted."
+
+#: src/bot-staff/commands/blacklist.ts:124
+msgid "That guild is not blacklisted."
+msgstr "That guild is not blacklisted."
+
+#: src/bot-staff/commands/blacklist.ts:59
+#: src/bot-staff/commands/blacklist.ts:110
+msgid "That guild is not in the database."
+msgstr "That guild is not in the database."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:267
+msgid "That leaderboard does not exist."
+msgstr "That leaderboard does not exist."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:388
+msgid "That leaderboard role has been removed!"
+msgstr "That leaderboard role has been removed!"
+
+#: src/bot/commands/settings/rewards/add-money.ts:108
+msgid "That money reward already exists."
+msgstr "That money reward already exists."
+
+#: src/bot/commands/settings/rewards/add-nickname.ts:63
+msgid "That nickname reward already exists."
+msgstr "That nickname reward already exists."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:377
+msgid "That role does not exist!"
+msgstr "That role does not exist!"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:220
+msgid "That role is already being used for a leaderboard role!"
+msgstr "That role is already being used for a leaderboard role!"
+
+#: src/bot/commands/settings/rewards/add-role.ts:110
+msgid "That role reward already exists."
+msgstr "That role reward already exists."
+
+#: src/bot-staff/commands/blacklist.ts:175
+msgid "That user is already blacklisted."
+msgstr "That user is already blacklisted."
+
+#: src/bot-staff/commands/blacklist.ts:226
+msgid "That user is not blacklisted."
+msgstr "That user is not blacklisted."
+
+#: src/bot-staff/commands/blacklist.ts:161
+#: src/bot-staff/commands/blacklist.ts:212
+msgid "That user is not in the database."
+msgstr "That user is not in the database."
+
+#: src/bot/commands/levels/xp/add.ts:42
+msgid "The amount of levels to add."
+msgstr "The amount of levels to add."
+
+#: src/bot/commands/levels/xp/remove.ts:42
+msgid "The amount of levels to remove."
+msgstr "The amount of levels to remove."
+
+#: src/bot/commands/levels/xp/set.ts:41
+msgid "The amount of levels to set."
+msgstr "The amount of levels to set."
+
+#: src/bot/commands/settings/rewards/add-money.ts:20
+msgid "The amount of money to give."
+msgstr "The amount of money to give."
+
+#: src/bot/commands/levels/xp/add.ts:31
+msgid "The amount of XP to add."
+msgstr "The amount of XP to add."
+
+#: src/bot/commands/levels/drop.ts:33
+msgid "The amount of XP to drop."
+msgstr "The amount of XP to drop."
+
+#: src/bot/commands/levels/xp/remove.ts:31
+msgid "The amount of XP to remove."
+msgstr "The amount of XP to remove."
+
+#: src/bot/commands/levels/xp/set.ts:30
+msgid "The amount of XP to set."
+msgstr "The amount of XP to set."
+
+#: src/bot/commands/levels/multiplier/set.ts:64
+msgid "The amount to set the multiplier to."
+msgstr "The amount to set the multiplier to."
+
+#: src/bot/commands/levels/import.ts:144
+msgid "The API key to use for the import."
+msgstr "The API key to use for the import."
+
+#: src/bot/commands/levels/drop.ts:44
+msgid "The channel to drop the XP in."
+msgstr "The channel to drop the XP in."
+
+#: src/bot/commands/settings/rewards/add-message.ts:35
+msgid "The channel to send the message in."
+msgstr "The channel to send the message in."
+
+#: src/settings/GUILD_SETTINGS.ts:897
+msgid "The channel where bot errors are logged."
+msgstr "The channel where bot errors are logged."
+
+#: src/settings/GUILD_SETTINGS.ts:832
+msgid "The channel where manual XP changes are logged."
+msgstr "The channel where manual XP changes are logged."
+
+#: src/settings/GUILD_SETTINGS.ts:806
+msgid "The channel where message XP events are logged."
+msgstr "The channel where message XP events are logged."
+
+#: src/settings/GUILD_SETTINGS.ts:884
+msgid "The channel where settings changes are logged."
+msgstr "The channel where settings changes are logged."
+
+#: src/settings/GUILD_SETTINGS.ts:647
+msgid "The channel where streak milestone announcements are sent."
+msgstr "The channel where streak milestone announcements are sent."
+
+#: src/settings/GUILD_SETTINGS.ts:771
+msgid "The channel where Tupperbox logs proxy messages, used to attribute XP to the correct user."
+msgstr "The channel where Tupperbox logs proxy messages, used to attribute XP to the correct user."
+
+#: src/settings/GUILD_SETTINGS.ts:819
+msgid "The channel where voice XP events are logged."
+msgstr "The channel where voice XP events are logged."
+
+#: src/settings/GUILD_SETTINGS.ts:845
+msgid "The channel where XP decay events are logged."
+msgstr "The channel where XP decay events are logged."
+
+#: src/settings/GUILD_SETTINGS.ts:858
+msgid "The channel where XP drop events are logged."
+msgstr "The channel where XP drop events are logged."
+
+#: src/settings/GUILD_SETTINGS.ts:871
+msgid "The channel where XP streak events are logged."
+msgstr "The channel where XP streak events are logged."
+
+#: src/bot/commands/levels/drop.ts:71
+msgid "The channel you provided is not a text channel."
+msgstr "The channel you provided is not a text channel."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:42
+msgid "The channel you want the leaderboard to be in."
+msgstr "The channel you want the leaderboard to be in."
+
+#: src/bot/commands/misc/referral.ts:23
+msgid "The code to use"
+msgstr "The code to use"
+
+#: src/database/magicCode.ts:44
+#: src/bot/commands/misc/referral.ts:37
+msgid "The code you provided is invalid or has expired."
+msgstr "The code you provided is invalid or has expired."
+
+#: src/bot/commands/levels/cooldown/set.ts:60
+msgid "The cooldown duration (e.g. 5s, 30s, 1m)."
+msgstr "The cooldown duration (e.g. 5s, 30s, 1m)."
+
+#: src/settings/GUILD_SETTINGS.ts:558
+msgid "The default background image for all rank cards in this server."
+msgstr "The default background image for all rank cards in this server."
+
+#: src/settings/GUILD_SETTINGS.ts:570
+msgid "The default primary accent color for all rank cards in this server."
+msgstr "The default primary accent color for all rank cards in this server."
+
+#: src/settings/GUILD_SETTINGS.ts:581
+msgid "The default secondary accent color for all rank cards in this server."
+msgstr "The default secondary accent color for all rank cards in this server."
+
+#: src/settings/GUILD_SETTINGS.ts:302
+msgid "The drop expiration time must be at least 5 minutes and at most 7 days."
+msgstr "The drop expiration time must be at least 5 minutes and at most 7 days."
+
+#: src/bot/commands/levels/cooldown/set.ts:90
+#: src/bot/commands/levels/cooldown/set.ts:106
+msgid "The duration you entered is invalid."
+msgstr "The duration you entered is invalid."
+
+#: src/bot/commands/levels/import.ts:135
+msgid "The file to import from."
+msgstr "The file to import from."
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:71
+msgid ""
+"The following message will now be sent when a user reaches level {0}{requiredRoleText}!\n"
+"\n"
+"{1}"
+msgstr ""
+"The following message will now be sent when a user reaches level {0}{requiredRoleText}!\n"
+"\n"
+"{1}"
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:72
+msgid ""
+"The following nickname will now be sent when a user reaches level {0}{requiredRoleText}!\n"
+"\n"
+"{1}\n"
+"Example:\n"
+"{2}"
+msgstr ""
+"The following nickname will now be sent when a user reaches level {0}{requiredRoleText}!\n"
+"\n"
+"{1}\n"
+"Example:\n"
+"{2}"
+
+#: src/settings/GUILD_SETTINGS.ts:102
+msgid "The formula used to calculate how much XP is required to reach each level."
+msgstr "The formula used to calculate how much XP is required to reach each level."
+
+#: src/bot/commands/levels/import.ts:605
+msgid "The formula used to calculate XP."
+msgstr "The formula used to calculate XP."
+
+#: src/settings/GUILD_SETTINGS.ts:64
+msgid "The highest level a user can reach. Disable to remove the limit."
+msgstr "The highest level a user can reach. Disable to remove the limit."
+
+#: src/bot/commands/settings/application.ts:46
+msgid "The ID of the application to authorize to your server."
+msgstr "The ID of the application to authorize to your server."
+
+#: src/bot/commands/settings/application.ts:145
+msgid "The ID of the application to deauthorize from your server."
+msgstr "The ID of the application to deauthorize from your server."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:355
+msgid "The leaderboard role to remove."
+msgstr "The leaderboard role to remove."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:85
+msgid "The leaderboard time period to add the role for."
+msgstr "The leaderboard time period to add the role for."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:230
+msgid "The leaderboard you want to delete."
+msgstr "The leaderboard you want to delete."
+
+#: src/bot/commands/levels/multiplier/set.ts:74
+msgid "The length of time to set the multiplier for."
+msgstr "The length of time to set the multiplier for."
+
+#: src/bot/commands/levels/multiplier/set.ts:95
+msgid "The length you entered is invalid."
+msgstr "The length you entered is invalid."
+
+#: src/bot/commands/settings/levelUpMessages.ts:104
+msgid "The level provided does not have a message set."
+msgstr "The level provided does not have a message set."
+
+#: src/bot/commands/settings/rewards/add-money.ts:29
+msgid "The level to give the money at."
+msgstr "The level to give the money at."
+
+#: src/bot/commands/settings/rewards/add-role.ts:30
+msgid "The level to give the role at"
+msgstr "The level to give the role at"
+
+#: src/bot/commands/settings/rewards/add-message.ts:25
+msgid "The level to send the message at."
+msgstr "The level to send the message at."
+
+#: src/bot/commands/settings/levelUpMessages.ts:37
+msgid "The level to send this message at, if not set, will be the default for all levels."
+msgstr "The level to send this message at, if not set, will be the default for all levels."
+
+#: src/bot/commands/settings/rewards/add-nickname.ts:28
+msgid "The level to set the nickname at."
+msgstr "The level to set the nickname at."
+
+#: src/bot/commands/settings/levelUpMessages.ts:81
+msgid "The level up message to clear."
+msgstr "The level up message to clear."
+
+#: src/bot/commands/settings/levelUpMessages.ts:141
+msgid "The level up message to view."
+msgstr "The level up message to view."
+
+#: src/bot/commands/misc/redeem.ts:23
+msgid "The magic code to redeem."
+msgstr "The magic code to redeem."
+
+#: src/settings/GUILD_SETTINGS.ts:274
+msgid "The maximum amount of time before another XP drop can happen."
+msgstr "The maximum amount of time before another XP drop can happen."
+
+#: src/settings/GUILD_SETTINGS.ts:325
+msgid "The maximum amount of XP a single drop can contain."
+msgstr "The maximum amount of XP a single drop can contain."
+
+#: src/settings/GUILD_SETTINGS.ts:48
+msgid "The maximum amount of XP a user can earn from a single message."
+msgstr "The maximum amount of XP a user can earn from a single message."
+
+#: src/settings/GUILD_SETTINGS.ts:285
+msgid "The maximum time between XP drops must be at least 5 minutes and at most 24 hours."
+msgstr "The maximum time between XP drops must be at least 5 minutes and at most 24 hours."
+
+#: src/settings/GUILD_SETTINGS.ts:708
+msgid "The message sent when a user reaches a streak milestone."
+msgstr "The message sent when a user reaches a streak milestone."
+
+#: src/settings/GUILD_SETTINGS.ts:341
+msgid "The message that will be sent when a user receives an XP drop. Use {amount} to reference the XP amount and {expire} to how much time they have to claim it."
+msgstr "The message that will be sent when a user receives an XP drop. Use {amount} to reference the XP amount and {expire} to how much time they have to claim it."
+
+#: src/bot/commands/settings/rewards/add-message.ts:16
+msgid "The message to send."
+msgstr "The message to send."
+
+#: src/settings/GUILD_SETTINGS.ts:256
+msgid "The minimum amount of time before another XP drop can happen."
+msgstr "The minimum amount of time before another XP drop can happen."
+
+#: src/settings/GUILD_SETTINGS.ts:309
+msgid "The minimum amount of XP a single drop can contain."
+msgstr "The minimum amount of XP a single drop can contain."
+
+#: src/settings/GUILD_SETTINGS.ts:32
+msgid "The minimum amount of XP a user can earn from a single message."
+msgstr "The minimum amount of XP a user can earn from a single message."
+
+#: src/settings/GUILD_SETTINGS.ts:155
+msgid "The minimum number of users required in a voice channel for anyone to earn XP."
+msgstr "The minimum number of users required in a voice channel for anyone to earn XP."
+
+#: src/settings/GUILD_SETTINGS.ts:267
+msgid "The minimum time between XP drops must be at least 5 minutes and at most 24 hours."
+msgstr "The minimum time between XP drops must be at least 5 minutes and at most 24 hours."
+
+#: src/settings/GUILD_SETTINGS.ts:676
+msgid "The minimum XP a user must earn in a day for it to count toward their streak."
+msgstr "The minimum XP a user must earn in a day for it to count toward their streak."
+
+#: src/bot/commands/settings/rewards/add-nickname.ts:19
+msgid "The nickname format to set."
+msgstr "The nickname format to set."
+
+#: src/bot/commands/levels/rank.ts:69
+msgid "The optional user to check the rank of."
+msgstr "The optional user to check the rank of."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:54
+msgid "The position to give the role at."
+msgstr "The position to give the role at."
+
+#: src/bot/commands/levels/import.ts:284
+msgid "The provided file is either of the wrong type or is corrupted. Please try again with a valid file."
+msgstr "The provided file is either of the wrong type or is corrupted. Please try again with a valid file."
+
+#: src/bot/components/settings/flows/rankCardBackground.ts:85
+msgid "The rank card background has been removed."
+msgstr "The rank card background has been removed."
+
+#: src/web/components/TRPCErrorBoundary.tsx:61
+msgid "The requested resource was not found."
+msgstr "The requested resource was not found."
+
+#: src/bot/commands/settings/rewards/remove.ts:43
+msgid "The reward does not exist."
+msgstr "The reward does not exist."
+
+#: src/bot/commands/settings/rewards/remove.ts:27
+msgid "The reward to remove."
+msgstr "The reward to remove."
+
+#: src/bot/commands/settings/rewards/base-add-reward.ts:39
+msgid "The role required to receive this reward."
+msgstr "The role required to receive this reward."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:45
+#: src/bot/commands/settings/rewards/add-role.ts:21
+msgid "The role to add as a reward."
+msgstr "The role to add as a reward."
+
+#: src/bot/commands/levels/xp/add.ts:59
+msgid "The role whose members to add XP for."
+msgstr "The role whose members to add XP for."
+
+#: src/bot/commands/levels/xp/remove.ts:62
+msgid "The role whose members to remove XP from."
+msgstr "The role whose members to remove XP from."
+
+#: src/bot/commands/levels/xp/reset.ts:36
+msgid "The role whose members to reset XP for."
+msgstr "The role whose members to reset XP for."
+
+#: src/bot/commands/levels/xp/set.ts:58
+msgid "The role whose members to set XP for."
+msgstr "The role whose members to set XP for."
+
+#: src/bot/settings/customFlowHandlers/rankCardBackground.ts:197
+msgid "The server rank card background has been set successfully."
+msgstr "The server rank card background has been set successfully."
+
+#: src/bot/commands/levels/import.ts:56
+msgid "The source to import from."
+msgstr "The source to import from."
+
+#: src/bot/commands/settings/application.ts:65
+#: src/bot/commands/settings/application.ts:166
+msgid "The specified application was not found."
+msgstr "The specified application was not found."
+
+#: src/bot/commands/levels/leaderboard.ts:76
+msgid "The time period to show the leaderboard for."
+msgstr "The time period to show the leaderboard for."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:79
+msgid "The time period to view the leaderboard for."
+msgstr "The time period to view the leaderboard for."
+
+#: src/bot/commands/levels/cooldown/clear.ts:37
+msgid "The type of cooldown to clear."
+msgstr "The type of cooldown to clear."
+
+#: src/bot/commands/levels/cooldown/set.ts:41
+msgid "The type of cooldown to set."
+msgstr "The type of cooldown to set."
+
+#: src/bot/commands/levels/leaderboard.ts:49
+msgid "The type of leaderboard to show."
+msgstr "The type of leaderboard to show."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:52
+msgid "The type of leaderboard you want to create."
+msgstr "The type of leaderboard you want to create."
+
+#: src/bot/commands/levels/multiplier/clear.ts:40
+msgid "The type of multiplier to clear."
+msgstr "The type of multiplier to clear."
+
+#: src/bot/commands/levels/multiplier/set.ts:41
+msgid "The type of multiplier to set."
+msgstr "The type of multiplier to set."
+
+#: src/bot/commands/levels/xp/add.ts:51
+msgid "The user to add XP for."
+msgstr "The user to add XP for."
+
+#: src/bot/commands/levels/xp/prune.ts:40
+msgid "The user to prune. Omit to prune all users who have left the server."
+msgstr "The user to prune. Omit to prune all users who have left the server."
+
+#: src/bot/commands/levels/xp/remove.ts:53
+msgid "The user to remove XP from."
+msgstr "The user to remove XP from."
+
+#: src/bot/commands/levels/xp/reset.ts:27
+msgid "The user to reset XP for."
+msgstr "The user to reset XP for."
+
+#: src/bot/commands/levels/xp/set.ts:50
+msgid "The user to set XP for."
+msgstr "The user to set XP for."
+
+#: src/bot/modals/levelUpMessage.ts:161
+msgid "The value must be a valid color name or hex code (such as {0})"
+msgstr "The value must be a valid color name or hex code (such as {0})"
+
+#: src/bot/modals/editSettingText.ts:206
+msgid "The value must be a valid color name or hex code (such as #${0})."
+msgstr "The value must be a valid color name or hex code (such as #${0})."
+
+#: src/bot/modals/editSettingText.ts:183
+msgid "The value you provided is not a valid link."
+msgstr "The value you provided is not a valid link."
+
+#: src/bot/modals/editSettingText.ts:140
+msgid "The value you provided is not a valid number."
+msgstr "The value you provided is not a valid number."
+
+#: src/bot/commands/settings/application.ts:230
+msgid "There are no authorized applications in this server."
+msgstr "There are no authorized applications in this server."
+
+#: src/bot/commands/levels/multiplier/clear.ts:75
+msgid "There are no channel multipliers set in this server."
+msgstr "There are no channel multipliers set in this server."
+
+#: src/bot/commands/levels/cooldown/clear.ts:64
+#: src/bot/commands/levels/cooldown/list.ts:29
+msgid "There are no cooldown overrides set in this server."
+msgstr "There are no cooldown overrides set in this server."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:298
+#: src/bot/commands/settings/leaderboardRoles.ts:456
+msgid "There are no leaderboard roles on this server!"
+msgstr "There are no leaderboard roles on this server!"
+
+#: src/bot/commands/levels/multiplier/list.ts:28
+msgid "There are no multipliers set in this server."
+msgstr "There are no multipliers set in this server."
+
+#: src/bot/rewards/util/RewardUtil.ts:128
+#: src/bot/commands/settings/rewards/list.ts:27
+msgid "There are no rewards on this server."
+msgstr "There are no rewards on this server."
+
+#: src/bot/commands/levels/multiplier/clear.ts:93
+msgid "There are no role multipliers set in this server."
+msgstr "There are no role multipliers set in this server."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:67
+msgid "Third"
+msgstr "Third"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:126
+#: src/web/pages/authorize/AuthorizeView.tsx:152
+msgid "This"
+msgstr "This"
+
+#: src/bot/structures/KiaiCommand.ts:115
+msgid "This action can only be ran by the owner of this server."
+msgstr "This action can only be ran by the owner of this server."
+
+#: src/bot/structures/KiaiCommand.ts:159
+msgid "This action can only be used by someone with the {0} key."
+msgstr "This action can only be used by someone with the {0} key."
+
+#: src/web/pages/dashboard/applications/ApiApplicationAuthorizeLinkSection.tsx:196
+msgid "This app is disabled. Enable it before sharing an authorize link."
+msgstr "This app is disabled. Enable it before sharing an authorize link."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:649
+msgid "This bot is locked. Editing controls are disabled."
+msgstr "This bot is locked. Editing controls are disabled."
+
+#: src/bot/commands/levels/multiplier/clear.ts:141
+msgid "This Channel does not have a multiplier assigned to it."
+msgstr "This Channel does not have a multiplier assigned to it."
+
+#: src/bot/commands/levels/xp/prune.ts:149
+msgid "This could take a while."
+msgstr "This could take a while."
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:180
+msgid "This grants Kiai's support team temporary dashboard access for this server. Access expires automatically after 24 hours."
+msgstr "This grants Kiai's support team temporary dashboard access for this server. Access expires automatically after 24 hours."
+
+#: src/web/pages/authorize/AuthorizeView.tsx:43
+msgid "This integration requests access to private information. Review its request below, and then once you're ready, hit Authorize."
+msgstr "This integration requests access to private information. Review its request below, and then once you're ready, hit Authorize."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:546
+msgid "This is how Kiai refers to itself internally. It can be different from your bot's name on Discord."
+msgstr "This is how Kiai refers to itself internally. It can be different from your bot's name on Discord."
+
+#: src/bot/commands/levels/import.ts:423
+msgid "This may take a while, started {importTimestamp}."
+msgstr "This may take a while, started {importTimestamp}."
+
+#: src/bot/commands/settings/reset.ts:101
+#: src/bot/commands/settings/reset.ts:209
+#: src/bot/components/reset.ts:45
+#: src/bot/components/reset.ts:80
+msgid "This may take a while."
+msgstr "This may take a while."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:98
+msgid "This Month"
+msgstr "This Month"
+
+#: src/bot/commands/settings/reset.ts:85
+#: src/bot/commands/settings/reset.ts:193
+#: src/bot/components/reset.ts:36
+msgid "This reset request has expired. Please re-run the command."
+msgstr "This reset request has expired. Please re-run the command."
+
+#: src/bot/commands/levels/cooldown/clear.ts:107
+msgid "This role does not have a cooldown override."
+msgstr "This role does not have a cooldown override."
+
+#: src/bot/commands/levels/multiplier/clear.ts:179
+msgid "This Role does not have a multiplier assigned to it."
+msgstr "This Role does not have a multiplier assigned to it."
+
+#: src/database/magicCode.ts:79
+msgid "This server already has an active premium subscription."
+msgstr "This server already has an active premium subscription."
+
+#: src/bot/commands/settings/rewards/add-money.ts:64
+msgid "This server does not have Unbelievaboat."
+msgstr "This server does not have Unbelievaboat."
+
+#: src/bot/commands/levels/import.ts:194
+msgid "This server has existing leveling data. To continue, please {0}reset the current leveling data and try again."
+msgstr "This server has existing leveling data. To continue, please {0}reset the current leveling data and try again."
+
+#: src/web/pages/dashboard/user/DashboardUserPreferencesPage.tsx:144
+#: src/web/pages/dashboard/server/DashboardSettingPage.tsx:183
+#: src/bot/components/settings/removeSettingsValue.ts:53
+msgid "This setting cannot be cleared."
+msgstr "This setting cannot be cleared."
+
+#: src/bot/components/settings/editSettings.ts:82
+msgid "This setting is only available to premium {0}."
+msgstr "This setting is only available to premium {0}."
+
+#: src/bot/commands/settings/autoLeaderboard.ts:130
+msgid "This setting is only available to premium servers."
+msgstr "This setting is only available to premium servers."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:483
+msgid "This should be completed {timestamp}."
+msgstr "This should be completed {timestamp}."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:94
+msgid "This Week"
+msgstr "This Week"
+
+#: src/bot/components/settings/flows/xpDropAmountSelect.ts:33
+msgid "Three times a day"
+msgstr "Three times a day"
+
+#: src/bot/modals/levelUpMessage.ts:93
+msgid "Thumbnail"
+msgstr "Thumbnail"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:121
+msgid "Tier"
+msgstr "Tier"
+
+#: src/bot/commands/settings/leaderboardRoles.ts:82
+#: src/bot/commands/settings/autoLeaderboard.ts:76
+#: src/bot/commands/levels/leaderboard.ts:73
+msgid "time"
+msgstr "time"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:131
+msgid "Time"
+msgstr "Time"
+
+#: src/settings/CATEGORIES.ts:55
+msgid "Time Leaderboards"
+msgstr "Time Leaderboards"
+
+#: src/bot/commands/settings/application.ts:73
+msgid "To authorize this application to access your server, please select which permissions you would like the application to have in your server."
+msgstr "To authorize this application to access your server, please select which permissions you would like the application to have in your server."
+
+#: src/web/pages/authorize/AuthorizeView.tsx:132
+msgid "to:"
+msgstr "to:"
+
+#: src/web/components/ui/sidebar.tsx:288
+#: src/web/components/ui/sidebar.tsx:300
+#: src/web/components/ui/sidebar.tsx:303
+msgid "Toggle Sidebar"
+msgstr "Toggle Sidebar"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:209
+msgid "Token looks too short"
+msgstr "Token looks too short"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:194
+msgid "Total XP"
+msgstr "Total XP"
+
+#: src/bot/commands/levels/import.ts:422
+msgid "Transferring Information"
+msgstr "Transferring Information"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:81
+#: src/web/components/TRPCErrorBoundary.tsx:79
+#: src/web/components/TRPCErrorBoundary.tsx:108
+msgid "Try Again"
+msgstr "Try Again"
+
+#: src/settings/GUILD_SETTINGS.ts:769
+msgid "Tupperbox Channel"
+msgstr "Tupperbox Channel"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:49
+#: src/bot/commands/levels/leaderboard.ts:46
+#: src/bot/commands/levels/multiplier/set.ts:38
+#: src/bot/commands/levels/cooldown/clear.ts:34
+#: src/bot/commands/levels/multiplier/clear.ts:37
+#: src/bot/commands/levels/cooldown/set.ts:38
+msgid "type"
+msgstr "type"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:132
+msgid "Type"
+msgstr "Type"
+
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:72
+msgid "Unable to load premium details right now."
+msgstr "Unable to load premium details right now."
+
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:264
+msgid "Unable to load this API application"
+msgstr "Unable to load this API application"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:379
+msgid "Unable to load this whitelabel bot"
+msgstr "Unable to load this whitelabel bot"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:163
+#: src/bot/commands/settings/autoLeaderboard.ts:179
+msgid "Unavailable"
+msgstr "Unavailable"
+
+#: src/web/components/ChannelSelect.tsx:82
+#: src/web/components/ChannelSelect.tsx:167
+msgid "Uncategorized"
+msgstr "Uncategorized"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:70
+msgid "unknown"
+msgstr "unknown"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:153
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:476
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:128
+#: src/web/pages/dashboard/server/DashboardPremiumPage.tsx:145
+#: src/bot/modals/customFormula.ts:159
+msgid "Unknown"
+msgstr "Unknown"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:241
+msgid "Unknown Server"
+msgstr "Unknown Server"
+
+#: src/web/pages/main/StatusPage.tsx:152
+msgid "Updated {0}"
+msgstr "Updated {0}"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:272
+msgid "Upgrade to premium to unlock premium-only settings."
+msgstr "Upgrade to premium to unlock premium-only settings."
+
+#: src/bot/settings/customFlowHandlers/rankCardBackground.ts:153
+msgid "Uploading image..."
+msgstr "Uploading image..."
+
+#: src/bot/modals/levelUpMessage.ts:72
+#: src/bot/modals/levelUpMessage.ts:94
+msgid "Use an image URL (placeholders supported). Leave empty to clear."
+msgstr "Use an image URL (placeholders supported). Leave empty to clear."
+
+#: src/bot/commands/levels/xp/prune.ts:36
+#: src/bot/commands/levels/xp/add.ts:50
+#: src/bot/commands/levels/xp/set.ts:49
+#: src/bot/commands/levels/xp/remove.ts:50
+#: src/bot/commands/levels/rank.ts:66
+#: src/bot/commands/levels/xp/reset.ts:24
+msgid "user"
+msgstr "user"
+
+#: src/web/components/UserSelect.tsx:169
+msgid "User"
+msgstr "User"
+
+#: src/web/pages/debug/DebugPage.tsx:151
+msgid "User {userId}"
+msgstr "User {userId}"
+
+#: src/web/pages/main/MarketingPage.tsx:59
+#: src/web/pages/main/MarketingPage.tsx:72
+#: src/web/pages/main/MarketingPage.tsx:89
+msgid "User avatar"
+msgstr "User avatar"
+
+#: src/bot/rewards/types/NicknameReward.ts:38
+msgid "User leveled down to level {0}"
+msgstr "User leveled down to level {0}"
+
+#: src/bot/rewards/types/NicknameReward.ts:37
+#: src/bot/rewards/types/MoneyReward.ts:38
+msgid "User leveled up to level {0}"
+msgstr "User leveled up to level {0}"
+
+#: src/bot-staff/commands/send-system-dm.ts:126
+msgid "User not found."
+msgstr "User not found."
+
+#: src/web/pages/main/premium/PremiumPage.tsx:99
+msgid "User Premium"
+msgstr "User Premium"
+
+#: src/bot/settings/customFlowHandlers/reactionXpDailyMax.ts:46
+msgid "Users earn XP from the first 3 reactions they give each day"
+msgstr "Users earn XP from the first 3 reactions they give each day"
+
+#: src/bot/settings/customFlowHandlers/reactionXpDailyMax.ts:52
+msgid "Users earn XP from the first 5 reactions they give each day"
+msgstr "Users earn XP from the first 5 reactions they give each day"
+
+#: src/bot/settings/customFlowHandlers/reactionXpDailyMax.ts:40
+msgid "Users earn XP from the first reaction they give each day"
+msgstr "Users earn XP from the first reaction they give each day"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:95
+msgid "Users Pruned"
+msgstr "Users Pruned"
+
+#: src/settings/GUILD_SETTINGS.ts:606
+msgid "Users with any of these roles will not earn XP."
+msgstr "Users with any of these roles will not earn XP."
+
+#: src/bot-staff/commands/set.ts:294
+msgid "Value is too large"
+msgstr "Value is too large"
+
+#: src/bot-staff/commands/set.ts:299
+msgid "Value is too small"
+msgstr "Value is too small"
+
+#: src/web/pages/dashboard/applications/DashboardApplicationsIndexPage.tsx:165
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:346
+#: src/web/components/Badge.tsx:36
+msgid "Verified"
+msgstr "Verified"
+
+#: src/bot/commands/settings/levelUpMessages.ts:130
+msgid "view"
+msgstr "view"
+
+#: src/bot/commands/settings/levelUpMessages.ts:131
+msgid "View a level up message."
+msgstr "View a level up message."
+
+#: src/bot/commands/settings/settings.ts:14
+msgid "View and change the server settings."
+msgstr "View and change the server settings."
+
+#: src/web/components/sidebar/userMenu.tsx:73
+msgid "View as Staff"
+msgstr "View as Staff"
+
+#: src/web/components/sidebar/userMenu.tsx:72
+msgid "View as User"
+msgstr "View as User"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:58
+msgid "View details"
+msgstr "View details"
+
+#: src/web/pages/dashboard/server/DashboardAuditLogPage.tsx:161
+msgid "View JSON"
+msgstr "View JSON"
+
+#: src/bot/commands/misc/ping.ts:129
+msgid "View Status Page"
+msgstr "View Status Page"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:202
+#: src/bot/commands/settings/autoLeaderboard.ts:64
+#: src/bot/commands/levels/leaderboard.ts:62
+msgid "Voice Minutes"
+msgstr "Voice Minutes"
+
+#: src/bot/commands/levels/leaderboard.ts:284
+msgid "Voice Minutes Leaderboard"
+msgstr "Voice Minutes Leaderboard"
+
+#: src/settings/CATEGORIES.ts:13
+#: src/settings/GUILD_SETTINGS.ts:125
+#: src/settings/GUILD_SETTINGS.ts:818
+msgid "Voice XP"
+msgstr "Voice XP"
+
+#: src/settings/GUILD_SETTINGS.ts:137
+msgid "Voice XP per Minute"
+msgstr "Voice XP per Minute"
+
+#: src/web/pages/activity/ActivityDashboardBootstrapPage.tsx:110
+msgid "Waiting for Discord SDK ready()"
+msgstr "Waiting for Discord SDK ready()"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:109
+msgid "wants to access Kiai in your community,"
+msgstr "wants to access Kiai in your community,"
+
+#: src/web/pages/main/StatusPage.tsx:290
+msgid "WB"
+msgstr "WB"
+
+#: src/bot/commands/levels/import.ts:390
+msgid ""
+"We can't import your role rewards automatically, so we'll try to detect them by looking at your server's roles.\n"
+"\n"
+"Scanning server roles..."
+msgstr ""
+"We can't import your role rewards automatically, so we'll try to detect them by looking at your server's roles.\n"
+"\n"
+"Scanning server roles..."
+
+#: src/bot/commands/levels/import.ts:523
+msgid "We couldn't detect any role rewards in your server, you can manually set them up later. Import will resume in 10 seconds."
+msgstr "We couldn't detect any role rewards in your server, you can manually set them up later. Import will resume in 10 seconds."
+
+#: src/bot/premadeMessages/settingsCategory.ts:44
+#: src/bot/premadeMessages/settingsCategory.ts:87
+msgid "We couldn't find a category with that name."
+msgstr "We couldn't find a category with that name."
+
+#: src/bot/components/settings/editSettings.ts:59
+#: src/bot/components/settings/flows/rankCardBackground.ts:63
+msgid "We couldn't find a setting with that name."
+msgstr "We couldn't find a setting with that name."
+
+#: src/bot/commands/levels/import.ts:540
+msgid "We detected the following role rewards. Are these correct?"
+msgstr "We detected the following role rewards. Are these correct?"
+
+#: src/web/pages/main/MarketingPage.tsx:36
+msgid "We handle"
+msgstr "We handle"
+
+#: src/bot/commands/misc/about.ts:33
+msgid "We'll handle leveling, so you can level up your community"
+msgstr "We'll handle leveling, so you can level up your community"
+
+#: src/web/pages/main/StatusPage.tsx:84
+msgid "Web"
+msgstr "Web"
+
+#: src/bot/commands/misc/about.ts:84
+msgid "Website"
+msgstr "Website"
+
+#: src/settings/GUILD_SETTINGS.ts:755
+msgid "Week Starts on Monday"
+msgstr "Week Starts on Monday"
+
+#: src/settings/GUILD_SETTINGS.ts:731
+msgid "Weekly Leaderboards"
+msgstr "Weekly Leaderboards"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:188
+msgid "Weekly Stats"
+msgstr "Weekly Stats"
+
+#: src/web/pages/dashboard/Setting.tsx:207
+msgid "Weeks"
+msgstr "Weeks"
+
+#: src/bot/commands/levels/import.ts:481
+msgid "Welcome to Kiai"
+msgstr "Welcome to Kiai"
+
+#: src/bot/commands/misc/referral.ts:16
+msgid "Were you referred to Kiai by someone? Use their code here!"
+msgstr "Were you referred to Kiai by someone? Use their code here!"
+
+#: src/settings/GUILD_SETTINGS.ts:361
+msgid "What happens to the drop message after it has been claimed."
+msgstr "What happens to the drop message after it has been claimed."
+
+#: src/bot/settings/customFlowHandlers/xpFormulaCustomFlow.ts:20
+msgid ""
+"When calculating the amount of XP a member needs for a certain level, {BOT_NAME} uses a formula. Your server's current formula is `{0}`.\n"
+"\n"
+"You can set a custom formula for your server using the button below. Make sure to include `{level}` in your formula, which will be replaced with the member's current level when calculating.\n"
+"\n"
+"Finally, if you want XP to start at 0 for every level, include `+ {xp}` in your formula."
+msgstr ""
+"When calculating the amount of XP a member needs for a certain level, {BOT_NAME} uses a formula. Your server's current formula is `{0}`.\n"
+"\n"
+"You can set a custom formula for your server using the button below. Make sure to include `{level}` in your formula, which will be replaced with the member's current level when calculating.\n"
+"\n"
+"Finally, if you want XP to start at 0 for every level, include `+ {xp}` in your formula."
+
+#: src/settings/GUILD_SETTINGS.ts:911
+msgid "When enabled, all bot responses will only be visible to the user who ran the command."
+msgstr "When enabled, all bot responses will only be visible to the user who ran the command."
+
+#: src/settings/GUILD_SETTINGS.ts:795
+msgid "When enabled, only the current fronter in a PluralKit system will earn XP."
+msgstr "When enabled, only the current fronter in a PluralKit system will earn XP."
+
+#: src/bot/settings/customFlowHandlers/rankCardBackground.ts:73
+msgid "When you're ready, reply to this message with the image you'd like to use as the rank card background. For the best results, use a 1000x300 pixel (10:3) image."
+msgstr "When you're ready, reply to this message with the image you'd like to use as the rank card background. For the best results, use a 1000x300 pixel (10:3) image."
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:112
+msgid "When your whitelabel bot is ready, it will show up here."
+msgstr "When your whitelabel bot is ready, it will show up here."
+
+#: src/settings/GUILD_SETTINGS.ts:480
+msgid "Where level up messages are sent. If not set, they are sent where the user leveled up."
+msgstr "Where level up messages are sent. If not set, they are sent where the user leveled up."
+
+#: src/bot/commands/settings/rewards/add-role.ts:40
+msgid "Whether to add or remove the role from the user."
+msgstr "Whether to add or remove the role from the user."
+
+#: src/bot/commands/settings/rewards/add-money.ts:40
+msgid "Whether to send the money to the user's bank instead of their wallet"
+msgstr "Whether to send the money to the user's bank instead of their wallet"
+
+#: src/web/pages/main/premium/PremiumPage.tsx:183
+msgid "Whitelabel"
+msgstr "Whitelabel"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:278
+msgid "Whitelabel Bot"
+msgstr "Whitelabel Bot"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelPage.tsx:399
+msgid "Whitelabel Bot Controls"
+msgstr "Whitelabel Bot Controls"
+
+#: src/web/pages/main/StatusPage.tsx:264
+msgid "Whitelabel bots"
+msgstr "Whitelabel bots"
+
+#: src/web/pages/dashboard/whitelabel/DashboardWhitelabelIndexPage.tsx:89
+#: src/web/components/sidebar/userMenu.tsx:57
+msgid "Whitelabel Bots"
+msgstr "Whitelabel Bots"
+
+#: src/web/pages/main/StatusPage.tsx:271
+msgid "Whitelabel data unavailable"
+msgstr "Whitelabel data unavailable"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:127
+msgid "WILL"
+msgstr "WILL"
+
+#: src/web/pages/authorize/AuthorizeView.tsx:153
+msgid "WILL NOT"
+msgstr "WILL NOT"
+
+#: src/bot/settings/customFlowHandlers/reactionXpDailyMax.ts:39
+msgid "x1"
+msgstr "x1"
+
+#: src/bot/settings/customFlowHandlers/reactionXpDailyMax.ts:45
+msgid "x3"
+msgstr "x3"
+
+#: src/bot/settings/customFlowHandlers/reactionXpDailyMax.ts:51
+msgid "x5"
+msgstr "x5"
+
+#: src/web/components/BreakpointIndicator.tsx:18
+msgid "xl"
+msgstr "xl"
+
+#: src/bot/commands/levels/xp/add.ts:28
+#: src/bot/commands/levels/xp/index.ts:21
+#: src/bot/commands/levels/xp/set.ts:27
+#: src/bot/commands/levels/xp/remove.ts:28
+msgid "xp"
+msgstr "xp"
+
+#: src/bot/commands/levels/rank.ts:317
+msgid "XP"
+msgstr "XP"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:56
+#: src/bot/commands/levels/leaderboard.ts:54
+msgid "XP and Levels"
+msgstr "XP and Levels"
+
+#: src/bot/commands/levels/leaderboard.ts:165
+msgid "XP and levels leaderboard for that time period is disabled in this server."
+msgstr "XP and levels leaderboard for that time period is disabled in this server."
+
+#: src/bot/commands/levels/leaderboard.ts:148
+msgid "XP and levels leaderboard is not available for that time period in this server."
+msgstr "XP and levels leaderboard is not available for that time period in this server."
+
+#: src/settings/GUILD_SETTINGS.ts:19
+msgid "XP Cooldown"
+msgstr "XP Cooldown"
+
+#: src/settings/CATEGORIES.ts:28
+#: src/settings/GUILD_SETTINGS.ts:844
+msgid "XP Decay"
+msgstr "XP Decay"
+
+#: src/web/pages/dashboard/server/DashboardServerPage.tsx:85
+msgid "XP Decay Processed"
+msgstr "XP Decay Processed"
+
+#: src/settings/CATEGORIES.ts:34
+#: src/settings/GUILD_SETTINGS.ts:857
+msgid "XP Drops"
+msgstr "XP Drops"
+
+#: src/settings/GUILD_SETTINGS.ts:400
+msgid "XP for Giving Reactions"
+msgstr "XP for Giving Reactions"
+
+#: src/settings/GUILD_SETTINGS.ts:432
+msgid "XP for Giving Super Reactions"
+msgstr "XP for Giving Super Reactions"
+
+#: src/settings/GUILD_SETTINGS.ts:416
+msgid "XP for Receiving Reactions"
+msgstr "XP for Receiving Reactions"
+
+#: src/settings/GUILD_SETTINGS.ts:448
+msgid "XP for Receiving Super Reactions"
+msgstr "XP for Receiving Super Reactions"
+
+#: src/settings/GUILD_SETTINGS.ts:100
+#: src/bot/modals/customFormula.ts:44
+msgid "XP Formula"
+msgstr "XP Formula"
+
+#: src/bot/commands/settings/reset.ts:229
+#: src/bot/components/reset.ts:65
+msgid "XP Reset Complete"
+msgstr "XP Reset Complete"
+
+#: src/bot/commands/settings/reset.ts:208
+#: src/bot/components/reset.ts:44
+msgid "XP Reset in Progress"
+msgstr "XP Reset in Progress"
+
+#: src/settings/GUILD_SETTINGS.ts:645
+msgid "XP Streak Announcement Channel"
+msgstr "XP Streak Announcement Channel"
+
+#: src/bot/commands/settings/autoLeaderboard.ts:147
+#: src/bot/commands/levels/leaderboard.ts:131
+msgid "XP streak leaderboards are only available for the all-time period."
+msgstr "XP streak leaderboards are only available for the all-time period."
+
+#: src/settings/GUILD_SETTINGS.ts:706
+msgid "XP Streak Message"
+msgstr "XP Streak Message"
+
+#: src/settings/CATEGORIES.ts:21
+#: src/settings/GUILD_SETTINGS.ts:633
+#: src/settings/GUILD_SETTINGS.ts:870
+#: src/bot/commands/settings/autoLeaderboard.ts:68
+#: src/bot/commands/levels/leaderboard.ts:66
+msgid "XP Streaks"
+msgstr "XP Streaks"
+
+#: src/bot/commands/levels/leaderboard.ts:285
+msgid "XP Streaks Leaderboard"
+msgstr "XP Streaks Leaderboard"
+
+#: src/bot/commands/settings/reset.ts:162
+msgid "xp-only"
+msgstr "xp-only"
+
+#: src/web/components/BreakpointIndicator.tsx:12
+msgid "xs"
+msgstr "xs"
+
+#: src/web/pages/dashboard/Setting.tsx:210
+msgid "Years"
+msgstr "Years"
+
+#: src/web/pages/dashboard/DashboardSidebar.tsx:210
+#: src/web/pages/dashboard/applications/DashboardApiApplicationPage.tsx:349
+msgid "Yes"
+msgstr "Yes"
+
+#: src/bot/commands/levels/import.ts:553
+msgid "Yes, these are correct"
+msgstr "Yes, these are correct"
+
+#: src/web/pages/main/MarketingPage.tsx:63
+msgid "You"
+msgstr "You"
+
+#: src/database/magicCode.ts:55
+msgid "You already have an active premium subscription."
+msgstr "You already have an active premium subscription."
+
+#: src/bot/settings/customFlowHandlers/reactionXpDailyMax.ts:62
+msgid "You are changing the ''{0}'' setting."
+msgstr "You are changing the ''{0}'' setting."
+
+#: src/bot/components/settings/editSettings.ts:184
+msgid "You are changing the '{0}' setting, its current value is ({prettyCurrentValue})."
+msgstr "You are changing the '{0}' setting, its current value is ({prettyCurrentValue})."
+
+#: src/bot/components/settings/editSettings.ts:118
+msgid "You are changing the '{0}' setting."
+msgstr "You are changing the '{0}' setting."
+
+#: src/jobs/votes.ts:137
+#: src/bot/components/disableVoteDMs.ts:18
+msgid "You are not currently receiving vote notifications in DMs."
+msgstr "You are not currently receiving vote notifications in DMs."
+
+#: src/bot/components/leaderboardFindMe.ts:82
+msgid "You are not on this leaderboard yet."
+msgstr "You are not on this leaderboard yet."
+
+#: src/bot/commands/levels/xp/add.ts:84
+#: src/bot/commands/levels/xp/set.ts:83
+#: src/bot/commands/levels/xp/remove.ts:87
+#: src/bot/commands/levels/xp/reset.ts:58
+msgid "You can only specify a user or a role, not both."
+msgstr "You can only specify a user or a role, not both."
+
+#: src/bot/commands/levels/xp/add.ts:96
+#: src/bot/commands/levels/xp/set.ts:95
+#: src/bot/commands/levels/xp/remove.ts:99
+msgid "You can only specify an amount of XP or levels, not both."
+msgstr "You can only specify an amount of XP or levels, not both."
+
+#: src/settings/GUILD_SETTINGS.ts:248
+msgid "You cannot make XP drops happen more than 100 times per day."
+msgstr "You cannot make XP drops happen more than 100 times per day."
+
+#: src/bot/commands/settings/leaderboardRoles.ts:159
+#: src/bot/commands/settings/rewards/add-role.ts:76
+msgid "You cannot use the @everyone role or roles owned by bots as leaderboard roles."
+msgstr "You cannot use the @everyone role or roles owned by bots as leaderboard roles."
+
+#: src/web/components/ChannelSelect.tsx:318
+msgid "You do not have any channels selected."
+msgstr "You do not have any channels selected."
+
+#: src/web/components/RoleSelect.tsx:309
+msgid "You do not have any roles selected."
+msgstr "You do not have any roles selected."
+
+#: src/web/components/UserSelect.tsx:224
+msgid "You do not have any users selected."
+msgstr "You do not have any users selected."
+
+#: src/web/components/TRPCErrorBoundary.tsx:50
+msgid "You don't have permission to access this resource."
+msgstr "You don't have permission to access this resource."
+
+#: src/web/components/UnsavedChanges.tsx:28
+msgid "You have unsaved changes."
+msgstr "You have unsaved changes."
+
+#: src/bot/commands/levels/multiplier/set.ts:114
+msgid "You must be a premium server to set a multiplier that lasts longer than 24 hours."
+msgstr "You must be a premium server to set a multiplier that lasts longer than 24 hours."
+
+#: src/web/pages/authorize/AuthorizeView.tsx:116
+msgid "You must have the"
+msgstr "You must have the"
+
+#: src/bot/commands/settings/application.ts:58
+#: src/bot/commands/settings/application.ts:160
+msgid "You must provide an application ID."
+msgstr "You must provide an application ID."
+
+#: src/settings/GUILD_SETTINGS.ts:57
+msgid "You must set maximum XP per message to be between 1 and 100 million XP."
+msgstr "You must set maximum XP per message to be between 1 and 100 million XP."
+
+#: src/settings/GUILD_SETTINGS.ts:41
+msgid "You must set minimum XP per message to be between 1 and 100 million XP."
+msgstr "You must set minimum XP per message to be between 1 and 100 million XP."
+
+#: src/settings/GUILD_SETTINGS.ts:395
+msgid "You must set the daily reaction limit to be between 1 and 100,000,000 reactions per day."
+msgstr "You must set the daily reaction limit to be between 1 and 100,000,000 reactions per day."
+
+#: src/settings/GUILD_SETTINGS.ts:334
+msgid "You must set the maximum XP drop amount to be between 1 and 100 million XP."
+msgstr "You must set the maximum XP drop amount to be between 1 and 100 million XP."
+
+#: src/settings/GUILD_SETTINGS.ts:164
+msgid "You must set the minimum users to gain voice XP to be between 1 and 100 users."
+msgstr "You must set the minimum users to gain voice XP to be between 1 and 100 users."
+
+#: src/settings/GUILD_SETTINGS.ts:318
+msgid "You must set the minimum XP drop amount to be between 1 and 100 million XP."
+msgstr "You must set the minimum XP drop amount to be between 1 and 100 million XP."
+
+#: src/settings/USER_SETTINGS.ts:76
+msgid "You must set the rank card opacity to be between 10 and 100."
+msgstr "You must set the rank card opacity to be between 10 and 100."
+
+#: src/settings/GUILD_SETTINGS.ts:148
+msgid "You must set the Voice XP per minute to be between 1 and 100 million XP."
+msgstr "You must set the Voice XP per minute to be between 1 and 100 million XP."
+
+#: src/settings/GUILD_SETTINGS.ts:217
+msgid "You must set the XP decay amount to be between 1 and 100 million XP."
+msgstr "You must set the XP decay amount to be between 1 and 100 million XP."
+
+#: src/settings/GUILD_SETTINGS.ts:201
+msgid "You must set the XP decay interval to be between 4 hours and 30 days."
+msgstr "You must set the XP decay interval to be between 4 hours and 30 days."
+
+#: src/settings/GUILD_SETTINGS.ts:411
+msgid "You must set the XP for giving reactions to be between 1 and 100,000,000 XP."
+msgstr "You must set the XP for giving reactions to be between 1 and 100,000,000 XP."
+
+#: src/settings/GUILD_SETTINGS.ts:443
+msgid "You must set the XP for giving super reactions to be between 1 and 100,000,000 XP."
+msgstr "You must set the XP for giving super reactions to be between 1 and 100,000,000 XP."
+
+#: src/settings/GUILD_SETTINGS.ts:427
+msgid "You must set the XP for receiving reactions to be between 1 and 100,000,000 XP."
+msgstr "You must set the XP for receiving reactions to be between 1 and 100,000,000 XP."
+
+#: src/settings/GUILD_SETTINGS.ts:459
+msgid "You must set the XP for receiving super reactions to be between 1 and 100,000,000 XP."
+msgstr "You must set the XP for receiving super reactions to be between 1 and 100,000,000 XP."
+
+#: src/settings/GUILD_SETTINGS.ts:669
+#: src/settings/GUILD_SETTINGS.ts:685
+#: src/settings/GUILD_SETTINGS.ts:701
+msgid "You must set this to at least 1."
+msgstr "You must set this to at least 1."
+
+#: src/bot-staff/commands/blacklist.ts:53
+#: src/bot-staff/commands/blacklist.ts:104
+msgid "You must specify a guild ID!"
+msgstr "You must specify a guild ID!"
+
+#: src/bot-staff/commands/blacklist.ts:155
+#: src/bot-staff/commands/blacklist.ts:206
+msgid "You must specify a user ID!"
+msgstr "You must specify a user ID!"
+
+#: src/bot/commands/levels/xp/add.ts:78
+#: src/bot/commands/levels/xp/set.ts:77
+#: src/bot/commands/levels/xp/remove.ts:81
+#: src/bot/commands/levels/xp/reset.ts:52
+msgid "You must specify a user or role to modify the XP for."
+msgstr "You must specify a user or role to modify the XP for."
+
+#: src/bot/commands/levels/xp/add.ts:90
+msgid "You must specify an amount of XP or levels to add."
+msgstr "You must specify an amount of XP or levels to add."
+
+#: src/bot/commands/levels/xp/remove.ts:93
+msgid "You must specify an amount of XP or levels to remove."
+msgstr "You must specify an amount of XP or levels to remove."
+
+#: src/bot/commands/levels/xp/set.ts:89
+msgid "You must specify an amount of XP or levels to set."
+msgstr "You must specify an amount of XP or levels to set."
+
+#: src/bot-staff/commands/debug.ts:57
+msgid "You must specify either a guild ID or a user ID!"
+msgstr "You must specify either a guild ID or a user ID!"
+
+#: src/settings/GUILD_SETTINGS.ts:353
+msgid "You received {amount} XP! It expires in {expire}."
+msgstr "You received {amount} XP! It expires in {expire}."
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:47
+msgid "You should receive a confirmation DM from Kiai."
+msgstr "You should receive a confirmation DM from Kiai."
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:46
+msgid "You should receive a DM from Kiai with more instructions to set up your whitelabel instance of Kiai."
+msgstr "You should receive a DM from Kiai with more instructions to set up your whitelabel instance of Kiai."
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:44
+msgid "You should receive a DM with a code that you can send to your friend to redeem the gift."
+msgstr "You should receive a DM with a code that you can send to your friend to redeem the gift."
+
+#: src/jobs/votes.ts:142
+#: src/bot/components/disableVoteDMs.ts:25
+msgid "You will no longer receive vote notifications in DMs."
+msgstr "You will no longer receive vote notifications in DMs."
+
+#: src/bot/commands/levels/import.ts:482
+msgid "Your data has been transferred successfully. Thank you for choosing Kiai!"
+msgstr "Your data has been transferred successfully. Thank you for choosing Kiai!"
+
+#: src/bot/commands/levels/rank.ts:476
+msgid "Your display name contains characters that can't be rendered, so your username was used instead."
+msgstr "Your display name contains characters that can't be rendered, so your username was used instead."
+
+#: src/bot/modals/customFormula.ts:188
+msgid "Your formula failed to calculate for one or more of the examples. Please check your formula and try again."
+msgstr "Your formula failed to calculate for one or more of the examples. Please check your formula and try again."
+
+#: src/bot/modals/customFormula.ts:210
+msgid "Your Formula Has Been Set"
+msgstr "Your Formula Has Been Set"
+
+#: src/settings/GUILD_SETTINGS.ts:117
+msgid "Your formula must include `{level}` in it, which will be replaced with the member's current level when calculating."
+msgstr "Your formula must include `{level}` in it, which will be replaced with the member's current level when calculating."
+
+#: src/bot/modals/customFormula.ts:241
+msgid "Your formula took over 3 seconds to calculate. Please enter a formula that is shorter and faster to calculate."
+msgstr "Your formula took over 3 seconds to calculate. Please enter a formula that is shorter and faster to calculate."
+
+#: src/settings/GUILD_SETTINGS.ts:723
+msgid "Your message must include `{streak}` in it, which will be replaced with the member's current streak (e.g. a 3 day streak would have 3 as the value of `{streak}`)."
+msgstr "Your message must include `{streak}` in it, which will be replaced with the member's current streak (e.g. a 3 day streak would have 3 as the value of `{streak}`)."
+
+#: src/bot/commands/misc/premium.ts:61
+msgid "Your Premium Status: {0}"
+msgstr "Your Premium Status: {0}"
+
+#: src/web/pages/main/premium/PremiumCompletePage.tsx:57
+msgid "Your purchase of {purchaseName} has been completed! {followup}"
+msgstr "Your purchase of {purchaseName} has been completed! {followup}"
+
+#: src/bot/settings/customFlowHandlers/rankCardBackground.ts:186
+msgid "Your rank card background has been set successfully."
+msgstr "Your rank card background has been set successfully."
+
+#: src/web/pages/dashboard/DashboardIndexPage.tsx:92
+msgid "Your Servers ({0})"
+msgstr "Your Servers ({0})"
+
+#: src/bot/commands/levels/xp/set.ts:101
+msgid "Your specified level or XP exceeds the maximum value of 100 million for XP and 999 for level."
+msgstr "Your specified level or XP exceeds the maximum value of 100 million for XP and 999 for level."
